@@ -13,9 +13,9 @@ Attacker client (Windows) --UDP 25454--> wc-live-server (Linux/Docker, stock Web
 
 | Run | Payload | Result | Evidence |
 |---|---|---|---|
-| 2026-12-18 03:09 / 03:12 | `payloads/svcsmall.264` (128 B, 16×64, `first_mb 1023`) | victim JVM killed twice (direct native fault once, heap corruption in a GC thread the other time) | `evidence/victim_hs_err_pid180324_gc_crash.log`, `victim_hs_err_pid181576_gc_crash.log` |
-| 2026-12-18 03:15:14 | `payloads/var_256_4095.264` (130 B) | `EXCEPTION_ACCESS_VIOLATION` at `javah264.dll` native code, thread `Webcam Client #0` | `evidence/victim_hs_err_pid97660.log`, `victim_client.out.log`, `attacker_client.out.log`, `server_latest.log` |
-| 2026-12-22 01:07:57 | `payloads/var_256_4095.264` (130 B) | `EXCEPTION_ACCESS_VIOLATION` at `javah264.dll+0x92bc4` (zeroing `pNzc[4095]`), same stack | `evidence/hs_err_pid185988.log`, `spy-185988.log`, `attacker_client.out.log`, `server_docker.log` |
+| 2026-12-18 03:09 / 03:12 | `payloads/svcsmall.264` (128 B, 16×64, `first_mb 1023`) | victim JVM killed twice (direct native fault once, heap corruption in a GC thread the other time) | `../evidence/live/victim_hs_err_pid180324_gc_crash.log`, `victim_hs_err_pid181576_gc_crash.log` |
+| 2026-12-18 03:15:14 | `payloads/var_256_4095.264` (130 B) | `EXCEPTION_ACCESS_VIOLATION` at `javah264.dll` native code, thread `Webcam Client #0` | `../evidence/live/victim_hs_err_pid97660.log`, `victim_client.out.log`, `attacker_client.out.log`, `server_latest.log` |
+| 2026-12-22 01:07:57 | `payloads/var_256_4095.264` (130 B) | `EXCEPTION_ACCESS_VIOLATION` at `javah264.dll+0x92bc4` (zeroing `pNzc[4095]`), same stack | `../evidence/live/hs_err_pid185988.log`, `spy-185988.log`, `attacker_client.out.log`, `server_docker.log` |
 
 Timeline of the 2026-12-22 run (host time UTC+3; the Docker server logs in UTC):
 
@@ -29,7 +29,7 @@ Timeline of the 2026-12-22 run (host time UTC+3; the Docker server logs in UTC):
 01:07:58  attacker chat: Victim left the game
 ```
 
-Faulting stack (`evidence/hs_err_pid185988.log`):
+Faulting stack (`../evidence/live/hs_err_pid185988.log`):
 
 ```
 Java frames:
