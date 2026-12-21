@@ -153,7 +153,7 @@ Two routes were validated end-to-end on the shipped DLL and in the live client:
 
 The limiting factor is the heap layout: `ctx − pData[0]` (delta) for a freshly created decoder is a different value on every launch. In 176 fresh live clients, 352 buffer deltas were all distinct (range −2.5 GB … +3.8 GB); only 7 buffers fall inside the 2.78 MB I_PCM luma window (`H ≤ 543`), and 6 of 176 decoders (3.4%) are on the luma grid for `ctx+325624`.
 
-![Live heap layout](images/fig-delta.png)
+![Live heap layout](../images/fig-delta.png)
 
 ---
 
