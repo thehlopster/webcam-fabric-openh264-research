@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="252" viewBox="0 0 1200 252" role="img" aria-labelledby="title desc">
+  <title id="title">webcam-fabric 4.4.1</title>
+  <desc id="desc">Remote heap out-of-bounds write in the bundled H.264 decoder. Research note / paper by hlop, 22 December 2026.</desc>
+  <defs>
+    <linearGradient id="bg">
+      <stop stop-color="#0b111d"/>
+      <stop offset="1" stop-color="#12253d"/>
+    </linearGradient>
+    <linearGradient id="ink">
+      <stop offset=".42" stop-color="#628bc2" stop-opacity="0"/>
+      <stop offset=".9" stop-color="#628bc2" stop-opacity=".25"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="22" patternUnits="userSpaceOnUse">
+      <path d="M0 0 40 22M0 22 40 0" fill="none" stroke="white" stroke-width="1"/>
+    </pattern>
+    <mask id="lines">
+      <rect width="1200" height="252" fill="url(#grid)"/>
+    </mask>
+    <g id="block" stroke="#0d1d32" stroke-width="1.5" stroke-linejoin="round">
+      <path d="m0 0 20 11 0 22-20-11Z"/>
+      <path d="m20 11 20-11v22L20 33Z" fill="#031530" fill-opacity=".44"/>
+      <path d="m0 0 20-11L40 0 20 11Z" fill="white" fill-opacity=".38"/>
+    </g>
+    <g id="voxel">
+      <path d="M0 0 20-11 40 0V22L20 33 0 22Z"/>
+      <use xlink:href="#block"/>
+    </g>
+    <g id="row">
+      <use xlink:href="#voxel"/>
+      <use xlink:href="#voxel" x="20" y="11"/>
+      <use xlink:href="#voxel" x="40" y="22"/>
+      <use xlink:href="#voxel" x="60" y="33"/>
+    </g>
+    <g id="layer">
+      <use xlink:href="#row" x="60"/>
+      <use xlink:href="#row" x="40" y="11"/>
+      <use xlink:href="#row" x="20" y="22"/>
+      <use xlink:href="#row" y="33"/>
+    </g>
+  </defs>
+  <rect width="1200" height="252" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="252" rx="14" fill="url(#ink)" mask="url(#lines)"/>
+  <g transform="translate(900 110)">
+    <path d="M-80 77 0 33 100 88 20 132Z" fill="#08152a" opacity=".65"/>
+    <use xlink:href="#layer" fill="#4066af"/>
+    <use xlink:href="#layer" fill="#4e88e4" y="-22"/>
+    <use xlink:href="#layer" fill="#63afff" y="-44"/>
+    <g fill="#92cfff" transform="translate(0 -66)">
+      <use xlink:href="#voxel" x="60"/>
+      <use xlink:href="#voxel" x="80" y="11"/>
+      <use xlink:href="#voxel" x="40" y="11"/>
+      <use xlink:href="#voxel" x="60" y="22"/>
+      <use xlink:href="#voxel" x="80" y="33"/>
+      <use xlink:href="#row" x="20" y="22"/>
+      <use xlink:href="#row" y="33"/>
+    </g>
+    <g fill="#ff705d">
+      <use xlink:href="#voxel" x="114" y="-56"/>
+      <use xlink:href="#voxel" x="126" y="-13"/>
+      <use xlink:href="#voxel" x="176" y="-42"/>
+      <use xlink:href="#voxel" transform="translate(214 -73) scale(.6)"/>
+      <use xlink:href="#voxel" transform="translate(238 -17) scale(.38)"/>
+    </g>
+    <path d="m-80 77 40-22 20 11 20-11m140 44 60-33 30 16.5" fill="none" stroke="#6eaafe" stroke-width="1.5" opacity=".65"/>
+    <path d="M-83 74h6v6h-6zM227 79.5h6v6h-6z" fill="#92cfff"/>
+  </g>
+  <g font-family="Consolas, 'Liberation Mono', monospace" font-size="18" letter-spacing="1">
+    <path d="M44 41h7v16h-7zm11 0h7v16h-7zm11 0h7v16h-7z" fill="#ff806c"/>
+    <text x="90" y="55" fill="#a2caff">RESEARCH NOTE / PAPER</text>
+    <text x="44" y="213" fill="#adc1db"><tspan fill="#fff" font-weight="bold">hlop</tspan>   ·   22 December 2026</text>
+  </g>
+  <g font-family="Arial, 'Liberation Sans', sans-serif">
+    <text x="41" y="123" font-size="66" font-weight="bold" letter-spacing="-2" fill="#f3f7ff">webcam-fabric <tspan fill="#8bbfff">4.4.1</tspan></text>
+    <text x="44" y="165" font-size="26" fill="#dbe8f9">Remote heap out-of-bounds write in the bundled H.264 decoder</text>
+  </g>
+</svg>

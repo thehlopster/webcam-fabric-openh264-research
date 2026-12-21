@@ -1,24 +1,45 @@
-# webcam-fabric 4.4.1 — remote heap out-of-bounds write in the bundled H.264 decoder
+# ![webcam-fabric 4.4.1 — remote heap out-of-bounds write in the bundled H.264 decoder](images/cover.svg "Research note / paper — 22 December 2026 — hlop")
 
-> **One 130-byte H.264 frame sent by any broadcasting player kills every viewer's Minecraft JVM.**
+<p align="center">
+  <a href="docs/FINDING.md"><strong>Full paper</strong></a> &nbsp;·&nbsp;
+  <a href="#abstract">Abstract</a> &nbsp;·&nbsp;
+  <a href="#summary">Summary</a> &nbsp;·&nbsp;
+  <a href="#impact">Impact</a> &nbsp;·&nbsp;
+  <a href="#remediation">Remediation</a> &nbsp;·&nbsp;
+  <a href="#contents">Contents</a>
+</p>
 
-*Research note / paper — 22 December 2026 — hlop*
+<p align="center">
+  <strong>One 130-byte H.264 frame sent by any broadcasting player kills every viewer's Minecraft JVM.</strong>
+</p>
 
-| | |
-|---|---|
+## Demo
+
+[![Two Minecraft clients during the live run, with a synchronized event log](images/demo.gif)](images/demo.mp4)
+
+<p align="center">
+  <a href="images/demo.mp4"><strong>▶ Watch the MP4</strong></a> &nbsp;·&nbsp;
+  <a href="images/demo-crash.png">Still of the crash</a>
+</p>
+
+A live run from 2026-12-22: two vanilla Minecraft 1.21.11 Fabric clients on a stock 1.21.11 Linux server with the unmodified `webcam-fabric-4.4.1-1.21.11.jar`. The attacker client carries a small helper mod (`live/mods/src/wc/atk/AtkMod.java`) that sends one `VideoC2SPacket(NalUnit(seq=1, 130-byte stream))`; the victim JVM dies the same second in `javah264.dll+0x92bc4` (see [live/README.md](live/README.md) and [evidence/live/hs_err_pid185988.log](evidence/live/hs_err_pid185988.log)).
+
+## Overview
+
+| Field | Details |
+|:---|:---|
 | **Product** | Webcam (`webcam-fabric-4.4.1-1.21.11.jar`), by DimasKama — [GitHub](https://github.com/DimasKama/Webcam), [Modrinth](https://modrinth.com/plugin/webcam-mod) |
 | **Component** | bundled H.264 decoder `ru.dimaskama.javah264` (`openh264-sys2 0.8.1`, Cisco OpenH264 at `c2e7c4a3`, post-v2.6.0), native `libjavah264.so` / `javah264.dll` |
-| **Artifact** | `webcam-fabric-4.4.1-1.21.11.jar` · 90,974,523 bytes · sha256 `658504098e57d25716063d67fc874df6af0ecf15074f85efa763630369fa6087` |
+| **Artifact** | `webcam-fabric-4.4.1-1.21.11.jar` · 90,974,523 bytes · sha256 <code>658504098e57d257<wbr>16063d67fc874df6<wbr>af0ecf15074f85ef<wbr>a763630369fa6087</code> |
 | **Class** | CWE-787 Out-of-bounds Write / CWE-122 Heap-based Buffer Overflow |
-| **Severity** | High (remote, no privileges, victim only watches a video stream; live JVM kill confirmed, RCE primitive demonstrated with a known heap delta) |
+| **Severity** | **High** (remote, no privileges, victim only watches a video stream; live JVM kill confirmed, RCE primitive demonstrated with a known heap delta) |
 | **Confidence** | Confirmed on `linux-x64` and `windows-x64`, standalone and end-to-end in Minecraft 1.21.11 |
 | **Reported** | 2026-12-22 · hlop |
-| **Status** | Unfixed in OpenH264 upstream (`cisco/openh264` master `d6f1960c`, 2026-12-16), no public advisory for this path |
+| **Status** | **Unfixed** in OpenH264 upstream (`cisco/openh264` master `d6f1960c`, 2026-12-16), no public advisory for this path |
 
 ## Abstract
 
 Webcam is a Minecraft mod and plugin that lets players broadcast webcams over UDP, compressed with a bundled Cisco OpenH264 decoder (`javah264`). The decoder trusts the geometry of the H.264 stream it receives. A single extension slice (NAL type 20, SVC) that reuses the active `pps_id 0` while resolving, through a subset SPS, to the same width but a taller height than the base IDR, is appended to the same access unit. The decoder then allocates per-macroblock arrays for the base geometry (64 macroblocks) but walks them with the extension slice's macroblock limit (4,112) and an attacker-chosen `first_mb_in_slice`. The result is a linear heap out-of-bounds write in the native library: a deterministic JVM kill with a 2,721-byte standalone stream, a 130-byte wire payload that fits the mod's UDP datagram limit, live crashes of a world-connected Minecraft 1.21.11 client, and — with the heap delta known — a control-flow hijack that runs an attacker command via `pGetI16x16LumaPredFunc[6] → system`.
-
 
 ## Summary
 
@@ -28,15 +49,7 @@ The bug is in the OpenH264 decoder. The extension slice (NAL type 20) reuses `pp
 
 ## The issue in one picture
 
-![One access unit, two geometries](images/fig-au.png)
-
-## Demo
-
-![demo](images/demo.gif)
-
-▶ [Watch the MP4](images/demo.mp4) · [still of the crash](images/demo-crash.png)
-
-A live run from 2026-12-22: two vanilla Minecraft 1.21.11 Fabric clients on a stock 1.21.11 Linux server with the unmodified `webcam-fabric-4.4.1-1.21.11.jar`. The attacker client carries a small helper mod (`live/mods/src/wc/atk/AtkMod.java`) that sends one `VideoC2SPacket(NalUnit(seq=1, 130-byte stream))`; the victim JVM dies the same second in `javah264.dll+0x92bc4` (see [live/README.md](live/README.md) and [evidence/live/hs_err_pid185988.log](evidence/live/hs_err_pid185988.log)).
+[![One access unit, two geometries](images/fig-au.png)](images/fig-au.png)
 
 ## Affected versions
 
@@ -46,22 +59,22 @@ A live run from 2026-12-22: two vanilla Minecraft 1.21.11 Fabric clients on a st
 
 ## Quick facts
 
-| | |
-|---|---|
-| Stream | `live/payloads/var_256_4095.264` — 130 B, sha256 `4c2160b919e34894e8bae66441d43f1c70ea222a1df1ef4ad7c9a5c5c98446a8` |
-| Standalone PoC | `poc/svc25.264` — 2,721 B, sha256 `d024a689eaf10b644024a0434570143ea1ec8e600d65ef794420bd6c43948be5` |
-| Linux x64 | `SIGSEGV (SEGV_ACCERR)` in `libjavah264.so+0xd5e10` / `+0xdade8`, exit 134 — 3/3 runs on the untouched jar, re-verified 2026-12-22 |
-| Windows x64 | `EXCEPTION_ACCESS_VIOLATION` in `javah264.dll+0x92bc4` (live client) / `destroyDecoder0` `+0x59f10` (standalone `Poc2.close()`) |
-| ASan | `heap-buffer-overflow` WRITE of size 4 at `decode_slice.cpp:1599`, 1,777 bytes past a 283-byte block (`sMb.pSliceIdc[]`) |
-| Wire limit | UDP datagram ≤ 2048 B in Netty 4.2.7 → payload ≤ 1,996 B (C2S) / ≤ ~1,960 B (S2C); the 130-byte payload fits with room to spare |
+| Item | Details |
+|:---|:---|
+| **Stream** | <code>live/payloads/<wbr>var_256_4095.264</code> — 130 B, sha256 <code>4c2160b919e34894<wbr>e8bae66441d43f1c<wbr>70ea222a1df1ef4a<wbr>d7c9a5c5c98446a8</code> |
+| **Standalone PoC** | `poc/svc25.264` — 2,721 B, sha256 <code>d024a689eaf10b64<wbr>4024a0434570143e<wbr>a1ec8e600d65ef79<wbr>4420bd6c43948be5</code> |
+| **Linux x64** | `SIGSEGV (SEGV_ACCERR)` in `libjavah264.so+0xd5e10` / `+0xdade8`, exit 134 — 3/3 runs on the untouched jar, re-verified 2026-12-22 |
+| **Windows x64** | <code>EXCEPTION_<wbr>ACCESS_<wbr>VIOLATION</code> in `javah264.dll+0x92bc4` (live client) / `destroyDecoder0` `+0x59f10` (standalone `Poc2.close()`) |
+| **ASan** | `heap-buffer-overflow` WRITE of size 4 at `decode_slice.cpp:1599`, 1,777 bytes past a 283-byte block (`sMb.pSliceIdc[]`) |
+| **Wire limit** | UDP datagram ≤ 2048 B in Netty 4.2.7 → payload ≤ 1,996 B (C2S) / ≤ ~1,960 B (S2C); the 130-byte payload fits with room to spare |
 
 ## Contents
 
 | Path | What |
-|---|---|
-| [docs/FINDING.md](docs/FINDING.md) | Full technical paper: root cause, PoC byte layout, primitives, live exploit, impact, remediation |
-| [live/README.md](live/README.md) | Live in-game PoC: 130-byte payload, attacker/observer mods, server, how to re-run |
-| [evidence/README.md](evidence/README.md) | Index of every log and what it shows |
+|:---|:---|
+| [docs/<wbr>FINDING.md](docs/FINDING.md) | Full technical paper: root cause, PoC byte layout, primitives, live exploit, impact, remediation |
+| [live/<wbr>README.md](live/README.md) | Live in-game PoC: 130-byte payload, attacker/observer mods, server, how to re-run |
+| [evidence/<wbr>README.md](evidence/README.md) | Index of every log and what it shows |
 | [poc/](poc/) | `svc25.264` + generator (`mkpoc25.py`, `bits.py`) + Java harness `Poc2.java` |
 | [live/](live/) | Live testbed: 130-byte payload generator, attacker/observer mods, server config, launch script |
 | [evidence/](evidence/) | Crash logs (`hs_err`), ASan report, testbench and live logs, layout table |
