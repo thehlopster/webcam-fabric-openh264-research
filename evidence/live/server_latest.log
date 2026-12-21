@@ -1,0 +1,22 @@
+[00:02:31] [KeepAliveThread/INFO]: Attacker timed out
+[00:02:31] [KeepAliveThread/INFO]: Victim timed out
+[00:02:39] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[00:02:39] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[00:06:53] [KeepAliveThread/INFO]: Attacker timed out
+[00:06:53] [KeepAliveThread/INFO]: Victim timed out
+[00:07:01] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[00:07:01] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[00:09:53] [Server thread/INFO]: Victim lost connection: Disconnected
+[00:09:53] [Server thread/INFO]: Victim left the game
+[00:12:13] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 43 at [REDACTED_COORDINATES]
+[00:12:13] [Server thread/INFO]: Victim joined the game
+[00:12:13] [Server thread/INFO]: Sending secret to Victim
+[00:12:13] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[00:12:28] [Server thread/INFO]: Victim lost connection: Disconnected
+[00:12:28] [Server thread/INFO]: Victim left the game
+[00:13:29] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 44 at [REDACTED_COORDINATES]
+[00:13:29] [Server thread/INFO]: Victim joined the game
+[00:13:29] [Server thread/INFO]: Sending secret to Victim
+[00:13:29] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[00:15:22] [Server thread/INFO]: Victim lost connection: Disconnected
+[00:15:22] [Server thread/INFO]: Victim left the game

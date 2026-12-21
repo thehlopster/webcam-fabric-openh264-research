@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "wc-exploit",
+  "version": "1.0.0",
+  "name": "Webcam Exploit Helper",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["wc.exploit.AttackMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "java": ">=21",
+    "minecraft": "1.21.11"
+  }
+}

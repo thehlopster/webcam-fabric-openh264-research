@@ -1,0 +1,20 @@
+files parsed: 181  fresh victim decoders (unique ctx): 176
+cur after 1 base frame: {1: 175, 0: 1}
+module-base tuples: 1 top: [(('7ff8214e0000', '7ff87f310000', '7ff87d250000', '7ff87fec0000', '7ff8429c0000'), 176)]
+all buffer deltas: n=352 positive=310 negative=42 distinct=352
+positive deltas <= 2,454,536 (luma range, delta+325624 < 543*5120): 7  values: [634912, 1023120, 1092528, 1155760, 1591840, 2025824, 2325616]
+buf0: n=176 in luma range [0,2.454M]=1 planable=1 values=[1591840]
+buf1: n=176 in luma range [0,2.454M]=6 planable=5 values=[634912, 1092528, 1155760, 2025824, 2325616]
+decoders with ANY planable buffer (H<=543, slot6): 6 / 176 = 3.4%
+   out/knownB\spy_attempt_3.log ctx=138e1db4140 cur=1 d0=3639793840 d1=1155760 plan0=False plan1=True
+   out/knownD\spy_base_16.log ctx=262cc740800 cur=1 d0=1591840 d1=772796544 plan0=True plan1=False
+   out/proof1\spy_base_1.log ctx=273a2e45ce0 cur=1 d0=735657104 d1=2025824 plan0=False plan1=True
+   out/proof1\spy_base_2.log ctx=19ed99bd020 cur=1 d0=-887696 d1=2325616 plan0=False plan1=True
+   out/proofC\spy_base_2.log ctx=280c94ea390 cur=1 d0=-4935632 d1=634912 plan0=False plan1=True
+   out/proofD\spy_base_13.log ctx=26e602ea720 cur=1 d0=17160032 d1=1092528 plan0=False plan1=True
+i16_slot6 325624       planable decoders 6 / 176 = 3.4%
+i16_slot4 325608       planable decoders 7 / 176 = 4.0%
+chroma_slot6 325704    planable decoders 5 / 176 = 2.8%
+chroma_slot4 325688    planable decoders 5 / 176 = 2.8%
+idct 325800            planable decoders 5 / 176 = 2.8%
+ctx+0 0                planable decoders 7 / 176 = 4.0%

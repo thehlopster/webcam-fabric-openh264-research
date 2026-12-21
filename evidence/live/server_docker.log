@@ -1,0 +1,804 @@
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[09:57:14] [main/INFO]: Loading Minecraft 1.21.11 with Fabric Loader 0.20.1
+[09:57:15] [main/WARN]: Warnings were found!
+ - Mod 'Webcam' (webcam) 4.4.1-1.21.11 recommends any version of modmenu, which is missing!
+	 - You should install any version of modmenu for the optimal experience.
+ - Mod 'Webcam' (webcam) 4.4.1-1.21.11 recommends any version of cloth-config, which is missing!
+	 - You should install any version of cloth-config for the optimal experience.
+[09:57:15] [main/INFO]: Loading 43 mods:
+	- fabric-api 0.141.7+1.21.11
+	   |-- fabric-api-base 1.0.5+4ebb5c083e
+	   |-- fabric-api-lookup-api-v1 1.6.114+20dc27073e
+	   |-- fabric-biome-api-v1 17.1.1+4fc5413f3e
+	   |-- fabric-block-api-v1 1.1.10+4ebb5c083e
+	   |-- fabric-block-view-api-v2 1.0.39+4ebb5c083e
+	   |-- fabric-command-api-v2 2.4.7+6b42a6003e
+	   |-- fabric-content-registries-v0 10.2.15+4fc5413f3e
+	   |-- fabric-convention-tags-v1 2.1.55+7f945d5b3e
+	   |-- fabric-convention-tags-v2 2.17.3+8ef948ba3e
+	   |-- fabric-crash-report-info-v1 0.3.23+4ebb5c083e
+	   |-- fabric-data-attachment-api-v1 1.8.49+eed0806f3e
+	   |-- fabric-data-generation-api-v1 23.5.1+88d7da613e
+	   |-- fabric-dimensions-v1 4.0.28+4fc5413f3e
+	   |-- fabric-entity-events-v1 3.1.1+1d0ab4303e
+	   |-- fabric-events-interaction-v0 4.1.1+3b89ecf63e
+	   |-- fabric-game-rule-api-v1 2.0.3+4fc5413f3e
+	   |-- fabric-item-api-v1 11.6.1+67f17bb43e
+	   |-- fabric-item-group-api-v1 4.2.37+4fc5413f3e
+	   |-- fabric-lifecycle-events-v1 2.6.15+4ebb5c083e
+	   |-- fabric-loot-api-v2 3.0.74+3f89f5a53e
+	   |-- fabric-loot-api-v3 2.0.21+78c8b4663e
+	   |-- fabric-message-api-v1 6.1.12+4ebb5c083e
+	   |-- fabric-networking-api-v1 5.1.6+6b6d71a53e
+	   |-- fabric-object-builder-api-v1 21.1.41+4fc5413f3e
+	   |-- fabric-particles-v1 4.2.12+4fc5413f3e
+	   |-- fabric-recipe-api-v1 8.2.4+4ebb5c083e
+	   |-- fabric-registry-sync-v0 6.2.6+1718722b3e
+	   |-- fabric-rendering-fluids-v1 3.1.43+4ebb5c083e
+	   |-- fabric-resource-conditions-api-v1 5.0.35+4fc5413f3e
+	   |-- fabric-resource-loader-v0 3.3.5+4fc5413f3e
+	   |-- fabric-resource-loader-v1 1.0.11+41ac47f03e
+	   |-- fabric-screen-handler-api-v1 1.3.162+4fc5413f3e
+	   |-- fabric-serialization-api-v1 1.0.5+4ebb5c083e
+	   |-- fabric-tag-api-v1 1.3.1+88d7da613e
+	   |-- fabric-transfer-api-v1 6.0.25+4fc5413f3e
+	   \-- fabric-transitive-access-wideners-v1 7.1.0+014c8cec3e
+	- fabricloader 0.20.1
+	   \-- mixinextras 0.5.5
+	- java 21
+	- minecraft 1.21.11
+	- webcam 4.4.1-1.21.11
+	   \-- fabric-permissions-api-v0 0.6.1
+[09:57:15] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=[REDACTED_PATH]/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[09:57:17] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[09:57:24] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[09:57:33] [main/INFO]: Loaded 1470 recipes
+[09:57:33] [main/INFO]: Loaded 1584 advancements
+[09:57:33] [main/INFO]: Applied 0 biome modifications to 0 of 65 new biomes in 1.549 ms
+[09:57:33] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[09:57:33] [Server thread/INFO]: Loading properties
+[09:57:33] [Server thread/INFO]: Default game type: SURVIVAL
+[09:57:33] [Server thread/INFO]: Generating keypair
+[09:57:33] [Server thread/INFO]: Starting Minecraft server on *:25565
+[09:57:34] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[09:57:34] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[09:57:34] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[09:57:34] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[09:57:34] [Server thread/INFO]: Preparing level "world"
+[09:57:34] [Server thread/INFO]: Loading 0 persistent chunks...
+[09:57:34] [Server thread/INFO]: Preparing spawn area: 100%
+[09:57:34] [Server thread/INFO]: Time elapsed: 44 ms
+[09:57:34] [Server thread/INFO]: Done (0.401s)! For help, type "help"
+[09:57:34] [Server thread/INFO]: Webcam server started on [REDACTED_IP]
+[09:58:03] [Server thread/INFO]: Attacker[/[REDACTED_IP]] logged in with entity id 9 at [REDACTED_COORDINATES]
+[09:58:03] [Server thread/INFO]: Attacker joined the game
+[09:58:03] [Server thread/INFO]: Sending secret to Attacker
+[09:58:04] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[10:00:40] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 14 at [REDACTED_COORDINATES]
+[10:00:40] [Server thread/INFO]: Victim joined the game
+[10:00:40] [Server thread/INFO]: Sending secret to Victim
+[10:00:40] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[10:09:28] [Server thread/INFO]: Victim lost connection: Disconnected
+[10:09:28] [Server thread/INFO]: Victim left the game
+[10:10:09] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 15 at [REDACTED_COORDINATES]
+[10:10:09] [Server thread/INFO]: Victim joined the game
+[10:10:10] [Server thread/INFO]: Sending secret to Victim
+[10:10:10] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[10:13:31] [Server thread/INFO]: Victim lost connection: Disconnected
+[10:13:31] [Server thread/INFO]: Victim left the game
+[10:14:01] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 16 at [REDACTED_COORDINATES]
+[10:14:01] [Server thread/INFO]: Victim joined the game
+[10:14:01] [Server thread/INFO]: Sending secret to Victim
+[10:14:02] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[10:15:50] [Server thread/INFO]: Victim lost connection: Disconnected
+[10:15:50] [Server thread/INFO]: Victim left the game
+[10:16:11] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 17 at [REDACTED_COORDINATES]
+[10:16:11] [Server thread/INFO]: Victim joined the game
+[10:16:11] [Server thread/INFO]: Sending secret to Victim
+[10:16:11] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[10:16:15] [Server thread/INFO]: Victim lost connection: Disconnected
+[10:16:15] [Server thread/INFO]: Victim left the game
+[10:16:36] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 18 at [REDACTED_COORDINATES]
+[10:16:36] [Server thread/INFO]: Victim joined the game
+[10:16:36] [Server thread/INFO]: Sending secret to Victim
+[10:16:36] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[10:16:40] [Server thread/INFO]: Victim lost connection: Disconnected
+[10:16:40] [Server thread/INFO]: Victim left the game
+[10:16:59] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 19 at [REDACTED_COORDINATES]
+[10:16:59] [Server thread/INFO]: Victim joined the game
+[10:16:59] [Server thread/INFO]: Sending secret to Victim
+[10:16:59] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[10:17:04] [Server thread/INFO]: Victim lost connection: Disconnected
+[10:17:04] [Server thread/INFO]: Victim left the game
+[10:17:24] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 20 at [REDACTED_COORDINATES]
+[10:17:24] [Server thread/INFO]: Victim joined the game
+[10:17:24] [Server thread/INFO]: Sending secret to Victim
+[10:17:25] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[10:17:28] [Server thread/INFO]: Victim lost connection: Disconnected
+[10:17:28] [Server thread/INFO]: Victim left the game
+[10:17:49] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 21 at [REDACTED_COORDINATES]
+[10:17:49] [Server thread/INFO]: Victim joined the game
+[10:17:49] [Server thread/INFO]: Sending secret to Victim
+[10:17:49] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[10:23:45] [Server thread/INFO]: Victim lost connection: Disconnected
+[10:23:45] [Server thread/INFO]: Victim left the game
+[11:10:46] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 25 at [REDACTED_COORDINATES]
+[11:10:46] [Server thread/INFO]: Victim joined the game
+[11:10:46] [Server thread/INFO]: Sending secret to Victim
+[11:10:46] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[11:10:47] [Server thread/INFO]: Victim lost connection: You logged in from another location
+[11:10:47] [Server thread/INFO]: Victim left the game
+[11:10:47] [Server thread/WARN]: handleDisconnection() called twice
+[11:10:47] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 26 at [REDACTED_COORDINATES]
+[11:10:47] [Server thread/INFO]: Victim joined the game
+[11:10:48] [Server thread/INFO]: Sending secret to Victim
+[11:10:48] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[11:10:52] [Server thread/INFO]: Victim lost connection: Disconnected
+[11:10:52] [Server thread/INFO]: Victim left the game
+[11:11:13] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 27 at [REDACTED_COORDINATES]
+[11:11:13] [Server thread/INFO]: Victim joined the game
+[11:11:13] [Server thread/INFO]: Sending secret to Victim
+[11:11:13] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[11:11:14] [Server thread/INFO]: Victim lost connection: You logged in from another location
+[11:11:14] [Server thread/INFO]: Victim left the game
+[11:11:14] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 28 at [REDACTED_COORDINATES]
+[11:11:14] [Server thread/INFO]: Victim joined the game
+[11:11:15] [Server thread/INFO]: Sending secret to Victim
+[11:11:15] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[11:11:19] [Server thread/INFO]: Victim lost connection: Disconnected
+[11:11:19] [Server thread/INFO]: Victim left the game
+[11:11:39] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 29 at [REDACTED_COORDINATES]
+[11:11:39] [Server thread/INFO]: Victim joined the game
+[11:11:39] [Server thread/INFO]: Sending secret to Victim
+[11:11:39] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[11:11:44] [Server thread/INFO]: Victim lost connection: Disconnected
+[11:11:44] [Server thread/INFO]: Victim left the game
+[11:12:04] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 30 at [REDACTED_COORDINATES]
+[11:12:04] [Server thread/INFO]: Victim joined the game
+[11:12:04] [Server thread/INFO]: Sending secret to Victim
+[11:12:04] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[11:12:08] [Server thread/INFO]: Victim lost connection: Disconnected
+[11:12:08] [Server thread/INFO]: Victim left the game
+[11:19:00] [KeepAliveThread/INFO]: Attacker timed out
+[11:19:08] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:19:33] [KeepAliveThread/INFO]: Attacker timed out
+[11:19:41] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:20:06] [KeepAliveThread/INFO]: Attacker timed out
+[11:20:15] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:20:37] [KeepAliveThread/INFO]: Attacker timed out
+[11:20:46] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:21:08] [KeepAliveThread/INFO]: Attacker timed out
+[11:21:17] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:21:39] [KeepAliveThread/INFO]: Attacker timed out
+[11:21:48] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:22:09] [KeepAliveThread/INFO]: Attacker timed out
+[11:22:18] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:22:40] [KeepAliveThread/INFO]: Attacker timed out
+[11:22:49] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:23:13] [KeepAliveThread/INFO]: Attacker timed out
+[11:23:21] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:23:46] [KeepAliveThread/INFO]: Attacker timed out
+[11:23:54] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:24:19] [KeepAliveThread/INFO]: Attacker timed out
+[11:24:28] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:24:50] [KeepAliveThread/INFO]: Attacker timed out
+[11:24:59] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:25:21] [KeepAliveThread/INFO]: Attacker timed out
+[11:25:30] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:25:52] [KeepAliveThread/INFO]: Attacker timed out
+[11:26:01] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:26:22] [KeepAliveThread/INFO]: Attacker timed out
+[11:26:31] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:26:53] [KeepAliveThread/INFO]: Attacker timed out
+[11:27:02] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:27:26] [KeepAliveThread/INFO]: Attacker timed out
+[11:27:34] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:27:59] [KeepAliveThread/INFO]: Attacker timed out
+[11:28:07] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:28:32] [KeepAliveThread/INFO]: Attacker timed out
+[11:28:40] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:29:04] [KeepAliveThread/INFO]: Attacker timed out
+[11:29:13] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:29:35] [KeepAliveThread/INFO]: Attacker timed out
+[11:29:44] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:30:06] [KeepAliveThread/INFO]: Attacker timed out
+[11:30:15] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:30:37] [KeepAliveThread/INFO]: Attacker timed out
+[11:30:46] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:31:08] [KeepAliveThread/INFO]: Attacker timed out
+[11:31:17] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:31:39] [KeepAliveThread/INFO]: Attacker timed out
+[11:31:47] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:32:12] [KeepAliveThread/INFO]: Attacker timed out
+[11:32:20] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:32:44] [KeepAliveThread/INFO]: Attacker timed out
+[11:32:52] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:33:17] [KeepAliveThread/INFO]: Attacker timed out
+[11:33:25] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:33:50] [KeepAliveThread/INFO]: Attacker timed out
+[11:33:59] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:34:20] [KeepAliveThread/INFO]: Attacker timed out
+[11:34:30] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:34:51] [KeepAliveThread/INFO]: Attacker timed out
+[11:35:00] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:35:22] [KeepAliveThread/INFO]: Attacker timed out
+[11:35:31] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:35:53] [KeepAliveThread/INFO]: Attacker timed out
+[11:36:02] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:36:24] [KeepAliveThread/INFO]: Attacker timed out
+[11:36:32] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:36:57] [KeepAliveThread/INFO]: Attacker timed out
+[11:37:05] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:37:29] [KeepAliveThread/INFO]: Attacker timed out
+[11:37:38] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:38:02] [KeepAliveThread/INFO]: Attacker timed out
+[11:38:10] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:38:35] [KeepAliveThread/INFO]: Attacker timed out
+[11:38:44] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:39:05] [KeepAliveThread/INFO]: Attacker timed out
+[11:39:14] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:39:36] [KeepAliveThread/INFO]: Attacker timed out
+[11:39:45] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:40:07] [KeepAliveThread/INFO]: Attacker timed out
+[11:40:16] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:40:38] [KeepAliveThread/INFO]: Attacker timed out
+[11:40:47] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:41:09] [KeepAliveThread/INFO]: Attacker timed out
+[11:41:17] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:41:41] [KeepAliveThread/INFO]: Attacker timed out
+[11:41:50] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:42:14] [KeepAliveThread/INFO]: Attacker timed out
+[11:42:22] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:42:47] [KeepAliveThread/INFO]: Attacker timed out
+[11:42:56] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:43:17] [KeepAliveThread/INFO]: Attacker timed out
+[11:43:26] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:43:48] [KeepAliveThread/INFO]: Attacker timed out
+[11:43:57] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:44:19] [KeepAliveThread/INFO]: Attacker timed out
+[11:44:28] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:44:50] [KeepAliveThread/INFO]: Attacker timed out
+[11:44:59] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:45:21] [KeepAliveThread/INFO]: Attacker timed out
+[11:45:30] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:47:30] [KeepAliveThread/INFO]: Attacker timed out
+[11:47:39] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[11:49:17] [KeepAliveThread/INFO]: Attacker timed out
+[11:49:26] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[12:01:57] [KeepAliveThread/INFO]: Attacker timed out
+[12:02:06] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[12:06:42] [KeepAliveThread/INFO]: Attacker timed out
+[12:06:51] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[12:09:49] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 31 at [REDACTED_COORDINATES]
+[12:09:49] [Server thread/INFO]: Victim joined the game
+[12:09:49] [Server thread/INFO]: Sending secret to Victim
+[12:09:49] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[12:09:53] [Server thread/INFO]: Victim lost connection: Disconnected
+[12:09:53] [Server thread/INFO]: Victim left the game
+[12:10:13] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 32 at [REDACTED_COORDINATES]
+[12:10:13] [Server thread/INFO]: Victim joined the game
+[12:10:14] [Server thread/INFO]: Sending secret to Victim
+[12:10:14] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[13:38:47] [Server thread/INFO]: Victim lost connection: Disconnected
+[13:38:47] [Server thread/INFO]: Victim left the game
+[13:39:09] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 36 at [REDACTED_COORDINATES]
+[13:39:09] [Server thread/INFO]: Victim joined the game
+[13:39:09] [Server thread/INFO]: Sending secret to Victim
+[13:39:09] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[13:39:13] [Server thread/INFO]: Victim lost connection: Disconnected
+[13:39:13] [Server thread/INFO]: Victim left the game
+[13:39:36] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 37 at [REDACTED_COORDINATES]
+[13:39:36] [Server thread/INFO]: Victim joined the game
+[13:39:36] [Server thread/INFO]: Sending secret to Victim
+[13:39:36] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[13:39:40] [Server thread/INFO]: Victim lost connection: Disconnected
+[13:39:40] [Server thread/INFO]: Victim left the game
+[13:40:04] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 38 at [REDACTED_COORDINATES]
+[13:40:04] [Server thread/INFO]: Victim joined the game
+[13:40:04] [Server thread/INFO]: Sending secret to Victim
+[13:40:04] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[13:40:08] [Server thread/INFO]: Victim lost connection: Disconnected
+[13:40:08] [Server thread/INFO]: Victim left the game
+[13:40:28] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 39 at [REDACTED_COORDINATES]
+[13:40:28] [Server thread/INFO]: Victim joined the game
+[13:40:29] [Server thread/INFO]: Sending secret to Victim
+[13:40:06] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[13:40:32] [KeepAliveThread/INFO]: Victim timed out
+[13:40:36] [Server thread/INFO]: Victim lost connection: Disconnected
+[13:40:36] [Server thread/INFO]: Victim left the game
+[13:51:43] [KeepAliveThread/INFO]: Attacker timed out
+[13:51:52] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[13:59:03] [KeepAliveThread/INFO]: Attacker timed out
+[13:59:12] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[14:06:59] [KeepAliveThread/INFO]: Attacker timed out
+[14:07:08] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[14:58:16] [KeepAliveThread/INFO]: Attacker timed out
+[14:58:25] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[14:58:49] [KeepAliveThread/INFO]: Attacker timed out
+[14:58:58] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[14:59:20] [KeepAliveThread/INFO]: Attacker timed out
+[14:59:29] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[14:59:51] [KeepAliveThread/INFO]: Attacker timed out
+[15:00:00] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:00:22] [KeepAliveThread/INFO]: Attacker timed out
+[15:00:31] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:00:53] [KeepAliveThread/INFO]: Attacker timed out
+[15:01:02] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:01:24] [KeepAliveThread/INFO]: Attacker timed out
+[15:01:32] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:01:56] [KeepAliveThread/INFO]: Attacker timed out
+[15:02:05] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:02:29] [KeepAliveThread/INFO]: Attacker timed out
+[15:02:37] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:03:02] [KeepAliveThread/INFO]: Attacker timed out
+[15:03:10] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:03:34] [KeepAliveThread/INFO]: Attacker timed out
+[15:03:44] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:04:05] [KeepAliveThread/INFO]: Attacker timed out
+[15:04:14] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:04:36] [KeepAliveThread/INFO]: Attacker timed out
+[15:04:45] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:05:07] [KeepAliveThread/INFO]: Attacker timed out
+[15:05:16] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:05:38] [KeepAliveThread/INFO]: Attacker timed out
+[15:05:47] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:06:09] [KeepAliveThread/INFO]: Attacker timed out
+[15:06:17] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:06:41] [KeepAliveThread/INFO]: Attacker timed out
+[15:06:49] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:07:14] [KeepAliveThread/INFO]: Attacker timed out
+[15:07:22] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:07:47] [KeepAliveThread/INFO]: Attacker timed out
+[15:07:56] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:08:17] [KeepAliveThread/INFO]: Attacker timed out
+[15:08:26] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:08:48] [KeepAliveThread/INFO]: Attacker timed out
+[15:08:57] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:09:19] [KeepAliveThread/INFO]: Attacker timed out
+[15:09:28] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:09:50] [KeepAliveThread/INFO]: Attacker timed out
+[15:09:59] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:10:21] [KeepAliveThread/INFO]: Attacker timed out
+[15:10:29] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:10:53] [KeepAliveThread/INFO]: Attacker timed out
+[15:11:02] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:11:26] [KeepAliveThread/INFO]: Attacker timed out
+[15:11:34] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:11:59] [KeepAliveThread/INFO]: Attacker timed out
+[15:12:07] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:12:32] [KeepAliveThread/INFO]: Attacker timed out
+[15:12:41] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:13:03] [KeepAliveThread/INFO]: Attacker timed out
+[15:13:12] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:13:34] [KeepAliveThread/INFO]: Attacker timed out
+[15:13:43] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:14:04] [KeepAliveThread/INFO]: Attacker timed out
+[15:14:13] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:14:35] [KeepAliveThread/INFO]: Attacker timed out
+[15:14:44] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:15:06] [KeepAliveThread/INFO]: Attacker timed out
+[15:15:14] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:15:39] [KeepAliveThread/INFO]: Attacker timed out
+[15:15:47] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:16:12] [KeepAliveThread/INFO]: Attacker timed out
+[15:16:20] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:16:44] [KeepAliveThread/INFO]: Attacker timed out
+[15:16:53] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:17:15] [KeepAliveThread/INFO]: Attacker timed out
+[15:17:24] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:17:46] [KeepAliveThread/INFO]: Attacker timed out
+[15:17:55] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:18:17] [KeepAliveThread/INFO]: Attacker timed out
+[15:18:26] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:18:47] [KeepAliveThread/INFO]: Attacker timed out
+[15:18:57] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:19:19] [KeepAliveThread/INFO]: Attacker timed out
+[15:19:27] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:19:51] [KeepAliveThread/INFO]: Attacker timed out
+[15:19:59] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:20:24] [KeepAliveThread/INFO]: Attacker timed out
+[15:20:32] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:20:57] [KeepAliveThread/INFO]: Attacker timed out
+[15:21:06] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:21:28] [KeepAliveThread/INFO]: Attacker timed out
+[15:21:37] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:21:59] [KeepAliveThread/INFO]: Attacker timed out
+[15:22:08] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:22:29] [KeepAliveThread/INFO]: Attacker timed out
+[15:22:38] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:23:00] [KeepAliveThread/INFO]: Attacker timed out
+[15:23:09] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[15:25:07] [KeepAliveThread/INFO]: Attacker timed out
+[15:25:16] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[16:13:30] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 48 at [REDACTED_COORDINATES]
+[16:13:30] [Server thread/INFO]: Victim joined the game
+[16:13:30] [Server thread/INFO]: Sending secret to Victim
+[16:13:31] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[17:04:42] [KeepAliveThread/INFO]: Attacker timed out
+[17:04:42] [KeepAliveThread/INFO]: Victim timed out
+[17:04:51] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[17:04:51] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:04:50] [KeepAliveThread/INFO]: Attacker timed out
+[18:04:50] [KeepAliveThread/INFO]: Victim timed out
+[18:04:59] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:04:59] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:05:21] [KeepAliveThread/INFO]: Attacker timed out
+[18:05:21] [KeepAliveThread/INFO]: Victim timed out
+[18:05:30] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:05:30] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:05:52] [KeepAliveThread/INFO]: Attacker timed out
+[18:05:52] [KeepAliveThread/INFO]: Victim timed out
+[18:06:01] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:06:01] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:06:22] [KeepAliveThread/INFO]: Attacker timed out
+[18:06:22] [KeepAliveThread/INFO]: Victim timed out
+[18:06:31] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:06:31] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:06:53] [KeepAliveThread/INFO]: Attacker timed out
+[18:06:53] [KeepAliveThread/INFO]: Victim timed out
+[18:07:02] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:07:02] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:07:26] [KeepAliveThread/INFO]: Attacker timed out
+[18:07:26] [KeepAliveThread/INFO]: Victim timed out
+[18:07:34] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:07:34] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:07:59] [KeepAliveThread/INFO]: Attacker timed out
+[18:07:59] [KeepAliveThread/INFO]: Victim timed out
+[18:08:07] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:08:07] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:08:32] [KeepAliveThread/INFO]: Attacker timed out
+[18:08:32] [KeepAliveThread/INFO]: Victim timed out
+[18:08:40] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:08:40] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:09:04] [KeepAliveThread/INFO]: Attacker timed out
+[18:09:04] [KeepAliveThread/INFO]: Victim timed out
+[18:09:13] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:09:13] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:09:35] [KeepAliveThread/INFO]: Attacker timed out
+[18:09:35] [KeepAliveThread/INFO]: Victim timed out
+[18:09:44] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:09:44] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:10:06] [KeepAliveThread/INFO]: Attacker timed out
+[18:10:06] [KeepAliveThread/INFO]: Victim timed out
+[18:10:15] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:10:15] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:10:37] [KeepAliveThread/INFO]: Attacker timed out
+[18:10:37] [KeepAliveThread/INFO]: Victim timed out
+[18:10:46] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:10:46] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:11:08] [KeepAliveThread/INFO]: Attacker timed out
+[18:11:08] [KeepAliveThread/INFO]: Victim timed out
+[18:11:17] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:11:17] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:11:39] [KeepAliveThread/INFO]: Attacker timed out
+[18:11:39] [KeepAliveThread/INFO]: Victim timed out
+[18:11:47] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:11:47] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:12:11] [KeepAliveThread/INFO]: Attacker timed out
+[18:12:11] [KeepAliveThread/INFO]: Victim timed out
+[18:12:19] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:12:20] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:12:44] [KeepAliveThread/INFO]: Attacker timed out
+[18:12:44] [KeepAliveThread/INFO]: Victim timed out
+[18:12:52] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:12:52] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:13:17] [KeepAliveThread/INFO]: Attacker timed out
+[18:13:17] [KeepAliveThread/INFO]: Victim timed out
+[18:13:26] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:13:26] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:13:48] [KeepAliveThread/INFO]: Attacker timed out
+[18:13:48] [KeepAliveThread/INFO]: Victim timed out
+[18:13:57] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:13:57] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:14:18] [KeepAliveThread/INFO]: Attacker timed out
+[18:14:18] [KeepAliveThread/INFO]: Victim timed out
+[18:14:27] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:14:27] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:14:49] [KeepAliveThread/INFO]: Attacker timed out
+[18:14:49] [KeepAliveThread/INFO]: Victim timed out
+[18:14:58] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:14:58] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:15:20] [KeepAliveThread/INFO]: Attacker timed out
+[18:15:20] [KeepAliveThread/INFO]: Victim timed out
+[18:15:29] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:15:29] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:15:51] [KeepAliveThread/INFO]: Attacker timed out
+[18:15:51] [KeepAliveThread/INFO]: Victim timed out
+[18:16:00] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:16:00] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:16:22] [KeepAliveThread/INFO]: Attacker timed out
+[18:16:22] [KeepAliveThread/INFO]: Victim timed out
+[18:16:30] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:16:30] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:16:54] [KeepAliveThread/INFO]: Attacker timed out
+[18:16:54] [KeepAliveThread/INFO]: Victim timed out
+[18:17:02] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:17:02] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:17:27] [KeepAliveThread/INFO]: Attacker timed out
+[18:17:27] [KeepAliveThread/INFO]: Victim timed out
+[18:17:36] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:17:36] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:17:58] [KeepAliveThread/INFO]: Attacker timed out
+[18:17:58] [KeepAliveThread/INFO]: Victim timed out
+[18:18:07] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:18:07] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:18:29] [KeepAliveThread/INFO]: Attacker timed out
+[18:18:29] [KeepAliveThread/INFO]: Victim timed out
+[18:18:38] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:18:38] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:18:59] [KeepAliveThread/INFO]: Attacker timed out
+[18:18:59] [KeepAliveThread/INFO]: Victim timed out
+[18:19:08] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:19:08] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:19:30] [KeepAliveThread/INFO]: Attacker timed out
+[18:19:30] [KeepAliveThread/INFO]: Victim timed out
+[18:19:39] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:19:39] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:20:01] [KeepAliveThread/INFO]: Attacker timed out
+[18:20:01] [KeepAliveThread/INFO]: Victim timed out
+[18:20:10] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:20:10] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:20:32] [KeepAliveThread/INFO]: Attacker timed out
+[18:20:32] [KeepAliveThread/INFO]: Victim timed out
+[18:20:40] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:20:40] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:21:04] [KeepAliveThread/INFO]: Attacker timed out
+[18:21:04] [KeepAliveThread/INFO]: Victim timed out
+[18:21:13] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:21:13] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:21:37] [KeepAliveThread/INFO]: Attacker timed out
+[18:21:37] [KeepAliveThread/INFO]: Victim timed out
+[18:21:45] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:21:45] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:22:10] [KeepAliveThread/INFO]: Attacker timed out
+[18:22:10] [KeepAliveThread/INFO]: Victim timed out
+[18:22:19] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:22:19] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:22:41] [KeepAliveThread/INFO]: Attacker timed out
+[18:22:41] [KeepAliveThread/INFO]: Victim timed out
+[18:22:50] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:22:50] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:23:11] [KeepAliveThread/INFO]: Attacker timed out
+[18:23:11] [KeepAliveThread/INFO]: Victim timed out
+[18:23:20] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:23:20] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:23:42] [KeepAliveThread/INFO]: Attacker timed out
+[18:23:42] [KeepAliveThread/INFO]: Victim timed out
+[18:23:51] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:23:51] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:24:13] [KeepAliveThread/INFO]: Attacker timed out
+[18:24:13] [KeepAliveThread/INFO]: Victim timed out
+[18:24:22] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:24:22] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:24:44] [KeepAliveThread/INFO]: Attacker timed out
+[18:24:44] [KeepAliveThread/INFO]: Victim timed out
+[18:24:52] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:24:52] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:25:16] [KeepAliveThread/INFO]: Attacker timed out
+[18:25:16] [KeepAliveThread/INFO]: Victim timed out
+[18:25:24] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:25:25] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:25:49] [KeepAliveThread/INFO]: Attacker timed out
+[18:25:49] [KeepAliveThread/INFO]: Victim timed out
+[18:25:57] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:25:57] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:26:22] [KeepAliveThread/INFO]: Attacker timed out
+[18:26:22] [KeepAliveThread/INFO]: Victim timed out
+[18:26:31] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:26:31] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:26:52] [KeepAliveThread/INFO]: Attacker timed out
+[18:26:52] [KeepAliveThread/INFO]: Victim timed out
+[18:27:01] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:27:01] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:27:24] [KeepAliveThread/INFO]: Attacker timed out
+[18:27:24] [KeepAliveThread/INFO]: Victim timed out
+[18:27:33] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:27:33] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:28:56] [KeepAliveThread/INFO]: Attacker timed out
+[18:28:56] [KeepAliveThread/INFO]: Victim timed out
+[18:29:05] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:29:05] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:31:05] [KeepAliveThread/INFO]: Attacker timed out
+[18:31:05] [KeepAliveThread/INFO]: Victim timed out
+[18:31:14] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:31:15] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:31:37] [KeepAliveThread/INFO]: Attacker timed out
+[18:31:37] [KeepAliveThread/INFO]: Victim timed out
+[18:31:46] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:31:46] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:33:55] [KeepAliveThread/INFO]: Attacker timed out
+[18:33:55] [KeepAliveThread/INFO]: Victim timed out
+[18:34:04] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:34:04] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[18:35:15] [KeepAliveThread/INFO]: Attacker timed out
+[18:35:15] [KeepAliveThread/INFO]: Victim timed out
+[18:35:24] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[18:35:24] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[19:28:38] [KeepAliveThread/INFO]: Attacker timed out
+[19:28:38] [KeepAliveThread/INFO]: Victim timed out
+[19:28:47] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[19:28:47] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[19:34:39] [KeepAliveThread/INFO]: Attacker timed out
+[19:34:39] [KeepAliveThread/INFO]: Victim timed out
+[19:34:48] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[19:34:48] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[19:45:09] [KeepAliveThread/INFO]: Attacker timed out
+[19:45:09] [KeepAliveThread/INFO]: Victim timed out
+[19:45:18] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[19:45:18] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[20:41:30] [KeepAliveThread/INFO]: Attacker timed out
+[20:41:30] [KeepAliveThread/INFO]: Victim timed out
+[20:41:39] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[20:41:39] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[20:48:18] [KeepAliveThread/INFO]: Attacker timed out
+[20:48:18] [KeepAliveThread/INFO]: Victim timed out
+[20:48:27] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[20:48:27] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:30:37] [KeepAliveThread/INFO]: Attacker timed out
+[21:30:37] [KeepAliveThread/INFO]: Victim timed out
+[21:30:46] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:30:46] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:31:07] [KeepAliveThread/INFO]: Attacker timed out
+[21:31:07] [KeepAliveThread/INFO]: Victim timed out
+[21:31:16] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:31:16] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:31:38] [KeepAliveThread/INFO]: Attacker timed out
+[21:31:38] [KeepAliveThread/INFO]: Victim timed out
+[21:31:46] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:31:46] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:32:11] [KeepAliveThread/INFO]: Attacker timed out
+[21:32:11] [KeepAliveThread/INFO]: Victim timed out
+[21:32:19] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:32:19] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:32:43] [KeepAliveThread/INFO]: Attacker timed out
+[21:32:43] [KeepAliveThread/INFO]: Victim timed out
+[21:32:52] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:32:52] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:33:16] [KeepAliveThread/INFO]: Attacker timed out
+[21:33:16] [KeepAliveThread/INFO]: Victim timed out
+[21:33:25] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:33:25] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:33:47] [KeepAliveThread/INFO]: Attacker timed out
+[21:33:47] [KeepAliveThread/INFO]: Victim timed out
+[21:33:56] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:33:56] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:34:18] [KeepAliveThread/INFO]: Attacker timed out
+[21:34:18] [KeepAliveThread/INFO]: Victim timed out
+[21:34:27] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:34:27] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:34:49] [KeepAliveThread/INFO]: Attacker timed out
+[21:34:49] [KeepAliveThread/INFO]: Victim timed out
+[21:34:58] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:34:58] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:35:19] [KeepAliveThread/INFO]: Attacker timed out
+[21:35:19] [KeepAliveThread/INFO]: Victim timed out
+[21:35:28] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:35:29] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:35:50] [KeepAliveThread/INFO]: Attacker timed out
+[21:35:50] [KeepAliveThread/INFO]: Victim timed out
+[21:35:59] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:35:59] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:36:21] [KeepAliveThread/INFO]: Attacker timed out
+[21:36:21] [KeepAliveThread/INFO]: Victim timed out
+[21:36:29] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:36:29] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:36:54] [KeepAliveThread/INFO]: Attacker timed out
+[21:36:54] [KeepAliveThread/INFO]: Victim timed out
+[21:37:02] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:37:02] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:37:27] [KeepAliveThread/INFO]: Attacker timed out
+[21:37:27] [KeepAliveThread/INFO]: Victim timed out
+[21:37:36] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:37:36] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:37:57] [KeepAliveThread/INFO]: Attacker timed out
+[21:37:57] [KeepAliveThread/INFO]: Victim timed out
+[21:38:06] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:38:06] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:38:28] [KeepAliveThread/INFO]: Attacker timed out
+[21:38:28] [KeepAliveThread/INFO]: Victim timed out
+[21:38:37] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:38:37] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:38:59] [KeepAliveThread/INFO]: Attacker timed out
+[21:38:59] [KeepAliveThread/INFO]: Victim timed out
+[21:39:08] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:39:08] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:39:30] [KeepAliveThread/INFO]: Attacker timed out
+[21:39:30] [KeepAliveThread/INFO]: Victim timed out
+[21:39:39] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:39:39] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:40:00] [KeepAliveThread/INFO]: Attacker timed out
+[21:40:00] [KeepAliveThread/INFO]: Victim timed out
+[21:40:09] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:40:09] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:40:31] [KeepAliveThread/INFO]: Attacker timed out
+[21:40:31] [KeepAliveThread/INFO]: Victim timed out
+[21:40:40] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:40:40] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:41:04] [KeepAliveThread/INFO]: Attacker timed out
+[21:41:04] [KeepAliveThread/INFO]: Victim timed out
+[21:41:12] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:41:12] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:41:37] [KeepAliveThread/INFO]: Attacker timed out
+[21:41:37] [KeepAliveThread/INFO]: Victim timed out
+[21:41:45] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:41:45] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:42:10] [KeepAliveThread/INFO]: Attacker timed out
+[21:42:10] [KeepAliveThread/INFO]: Victim timed out
+[21:42:19] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:42:19] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:42:41] [KeepAliveThread/INFO]: Attacker timed out
+[21:42:41] [KeepAliveThread/INFO]: Victim timed out
+[21:42:50] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:42:50] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:43:11] [KeepAliveThread/INFO]: Attacker timed out
+[21:43:11] [KeepAliveThread/INFO]: Victim timed out
+[21:43:21] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:43:21] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:43:42] [KeepAliveThread/INFO]: Attacker timed out
+[21:43:42] [KeepAliveThread/INFO]: Victim timed out
+[21:43:51] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:43:51] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:44:13] [KeepAliveThread/INFO]: Attacker timed out
+[21:44:13] [KeepAliveThread/INFO]: Victim timed out
+[21:44:22] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:44:22] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:44:44] [KeepAliveThread/INFO]: Attacker timed out
+[21:44:44] [KeepAliveThread/INFO]: Victim timed out
+[21:44:52] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:44:52] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:45:16] [KeepAliveThread/INFO]: Attacker timed out
+[21:45:16] [KeepAliveThread/INFO]: Victim timed out
+[21:45:25] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:45:25] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:45:49] [KeepAliveThread/INFO]: Attacker timed out
+[21:45:49] [KeepAliveThread/INFO]: Victim timed out
+[21:45:57] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:45:57] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:46:22] [KeepAliveThread/INFO]: Attacker timed out
+[21:46:22] [KeepAliveThread/INFO]: Victim timed out
+[21:46:31] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:46:31] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:46:53] [KeepAliveThread/INFO]: Attacker timed out
+[21:46:53] [KeepAliveThread/INFO]: Victim timed out
+[21:47:02] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:47:02] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:47:24] [KeepAliveThread/INFO]: Attacker timed out
+[21:47:24] [KeepAliveThread/INFO]: Victim timed out
+[21:47:33] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:47:33] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:47:54] [KeepAliveThread/INFO]: Attacker timed out
+[21:47:54] [KeepAliveThread/INFO]: Victim timed out
+[21:48:04] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:48:04] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:48:25] [KeepAliveThread/INFO]: Attacker timed out
+[21:48:25] [KeepAliveThread/INFO]: Victim timed out
+[21:48:34] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:48:34] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:50:01] [KeepAliveThread/INFO]: Attacker timed out
+[21:50:01] [KeepAliveThread/INFO]: Victim timed out
+[21:50:11] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:50:11] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:50:33] [KeepAliveThread/INFO]: Attacker timed out
+[21:50:33] [KeepAliveThread/INFO]: Victim timed out
+[21:50:42] [Webcam Server #0/INFO]: Successfully authenticated Attacker
+[21:50:42] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[21:59:21] [Server thread/INFO]: Victim lost connection: Disconnected
+[21:59:21] [Server thread/INFO]: Victim left the game
+[22:01:42] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 54 at [REDACTED_COORDINATES]
+[22:01:42] [Server thread/INFO]: Victim joined the game
+[22:01:42] [Server thread/INFO]: Sending secret to Victim
+[22:01:42] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[22:06:35] [Server thread/INFO]: Victim lost connection: Disconnected
+[22:06:35] [Server thread/INFO]: Victim left the game
+[22:08:03] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 55 at [REDACTED_COORDINATES]
+[22:08:03] [Server thread/INFO]: Victim joined the game
+[22:08:03] [Server thread/INFO]: Sending secret to Victim
+[22:08:03] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[22:08:25] [Server thread/INFO]: Victim lost connection: Disconnected
+[22:08:25] [Server thread/INFO]: Victim left the game
+[22:09:52] [Server thread/INFO]: Victim[/[REDACTED_IP]] logged in with entity id 56 at [REDACTED_COORDINATES]
+[22:09:52] [Server thread/INFO]: Victim joined the game
+[22:09:52] [Server thread/INFO]: Sending secret to Victim
+[22:09:53] [Webcam Server #0/INFO]: Successfully authenticated Victim
+[22:10:18] [Server thread/INFO]: Victim lost connection: Disconnected
+[22:10:18] [Server thread/INFO]: Victim left the game

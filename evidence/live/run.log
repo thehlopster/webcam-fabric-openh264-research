@@ -1,0 +1,30 @@
+START out=[REDACTED_PATH] max_attempts=100 cmd=cd>m1 mark=m1 system=7ff87d32bae0
+ATT 1 ctx=22ecfa17980 cur=1 deltas={0: 795083904, 1: 874841760} planable={0: False, 1: False}
+ATT 2 ctx=2506134e9e0 cur=1 deltas={0: 3537712528, 1: 3540568320} planable={0: False, 1: False}
+ATT 3 ctx=228d276dfa0 cur=1 deltas={0: 2178365344, 1: 2181750688} planable={0: False, 1: False}
+ATT 4 ctx=1b165d18020 cur=1 deltas={0: 2261395296, 1: 2212415408} planable={0: False, 1: False}
+ATT 5 ctx=2ee28d903b0 cur=1 deltas={0: 8188192, 1: 952856464} planable={0: False, 1: False}
+ATT 6 ctx=1eba126aec0 cur=1 deltas={0: 1192026048, 1: 1187573760} planable={0: False, 1: False}
+ATT 7 ctx=2e01ef2d1b0 cur=1 deltas={0: 573930352, 1: 574200928} planable={0: False, 1: False}
+ATT 8 ctx=26fa0c70070 cur=1 deltas={0: 803153792, 1: 894177920} planable={0: False, 1: False}
+ATT 9 ctx=1364334a200 cur=1 deltas={0: 981024512, 1: 140446640} planable={0: False, 1: False}
+ATT 10 ctx=25845b8e190 cur=1 deltas={0: 910839344, 1: 887018752} planable={0: False, 1: False}
+ATT 11 ctx=205e05f8020 cur=1 deltas={0: 2506989488, 1: 2478202288} planable={0: False, 1: False}
+ATT 12 ctx=1be51c66590 cur=1 deltas={0: 968189184, 1: 952161728} planable={0: False, 1: False}
+ATT 13 ctx=26e602ea720 cur=1 deltas={0: 17160032, 1: 1092528} planable={0: False, 1: True}
+  extra base decoded, cur=0 target buf=1 still 1092528
+  TARGET buf=1 delta=1092528 plan=(276, 14, 15, 8) H=277 gen={'A': 276, 'X': 14, 'R': 15, 'slotOff': 8, 'kp': 4430, 'H': 277, 'a_len': 1284, 'b_len': 128, 'pred_off': 1413344, 'delta': 1092528}
+    DQ n=1 t=1797726887595 dq=26d8c775bf0 iMbW=16 iMbH=4 pLumaQp=26e5f9fc2a0 pLumaQp-pd0=-8272080 lqSpan=8688 lqNeed=64 lqOk=true lqSz=64 lqBuf=26e5f9fc290 lqBufOk=true pScaled=26d8b8aedd0 pScaled-pd0=-3566407072 scSz=49152 pdec=26d8a3e8340 pdecHpx=64 pd
+    PIC n=1 t=1797726887597 pdec=26d8a3e8340 cap=2 cur=1 [i=0 pd0=26e5f28cfc0 pd1-pd0=33264 wpx=256 hpx=64 pbufSz=61440 L64=........ R00=........] [i=1* pd0=26e601dfb70 pd1-pd0=33264 wpx=256 hpx=64 pbufSz=61440 L64=~~~~~~~~ R00=~~~~~~~~]
+    SLOT t=1797726887597 slot6=7ff821503110 i16slots= 7ff821502700 7ff821502520 7ff821502ed0 7ff821502300 7ff821561cf0 7ff821503040 7ff821503110 7ff821562e90 7ff821502290 7ff8215627d0 7ff821502cf0 7ff821502930 7ff821502c40 7ff821502b00 7ff821502d60 7ff82
+    DQ n=2 t=1797726887865 dq=26d8c775bf0 iMbW=16 iMbH=4 pLumaQp=26e5f9fc2a0 pLumaQp-pd0=7795424 lqSpan=8688 lqNeed=64 lqOk=true lqSz=64 lqBuf=26e5f9fc290 lqBufOk=true pScaled=26d8b8aedd0 pScaled-pd0=-3550339568 scSz=49152 pdec=26d8a3eaaa0 pdecHpx=64 pde
+    PIC n=2 t=1797726887865 pdec=26d8a3eaaa0 cap=2 cur=0 [i=0* pd0=26e5f28cfc0 pd1-pd0=33264 wpx=256 hpx=64 pbufSz=61440 L64=~~~~~~~~ R00=~~~~~~~~] [i=1 pd0=26e601dfb70 pd1-pd0=33264 wpx=256 hpx=64 pbufSz=61440 L64=~~~~~~~~ R00=~~~~~~~~]
+    DQ n=3 t=1797726888169 dq=26d8c775bf0 iMbW=16 iMbH=277 pLumaQp=26e5f9fc2a0 pLumaQp-pd0=-8272080 lqSpan=8688 lqNeed=4432 lqOk=true lqSz=64 lqBuf=26e5f9fc290 lqBufOk=true pScaled=26d8b8aedd0 pScaled-pd0=-3566407072 scSz=49152 pdec=26d8a3e8340 pdecHpx=4
+    PIC n=3 t=1797726888170 pdec=26d8a3e8340 cap=2 cur=1 [i=0 pd0=26e5f28cfc0 pd1-pd0=33264 wpx=256 hpx=64 pbufSz=61440 L64=~~~~~~~~ R00=~~~~~~~~] [i=1* pd0=26e601dfb70 pd1-pd0=33264 wpx=256 hpx=4432 pbufSz=61440 L64=~~~~~~~~ R00=cd>m1...]
+    SLOT t=1797726888170 slot6=7ff87d32bae0 i16slots= 7ff821502700 7ff821502520 7ff821502ed0 7ff821502300 7ff821561cf0 0 7ff87d32bae0 7ff821562e90 7ff821502290 7ff8215627d0 7ff821502cf0 7ff821502930 7ff821502c40 7ff821502b00 7ff821502d60 7ff821502ba0 ctx
+    DQ n=4 t=1797726888570 dq=26d8c775bf0 iMbW=16 iMbH=4 pLumaQp=26e5f9fc2a0 pLumaQp-pd0=-8272080 lqSpan=8688 lqNeed=64 lqOk=true lqSz=64 lqBuf=26e5f9fc290 lqBufOk=true pScaled=26d8b8aedd0 pScaled-pd0=-3566407072 scSz=49152 pdec=26d8a3e8340 pdecHpx=4432 
+    PIC n=4 t=1797726888592 pdec=26d8a3e8340 cap=2 cur=1 [i=0 pd0=26e5f28cfc0 pd1-pd0=33264 wpx=256 hpx=64 pbufSz=61440 L64=~~~~~~~~ R00=~~~~~~~~] [i=1* pd0=26e601dfb70 pd1-pd0=33264 wpx=256 hpx=4432 pbufSz=61440 L64=~~~~~~~~ R00=ab<k/...]
+RESULT att=13 buf=1 delta=1092528 H=277 marker=True alive=1 hs_err=[]
+MARKER_CONTENT b'[REDACTED_PATH]\r\n'
+MARKER_AT [REDACTED_PATH] bytes=56
+SUCCESS

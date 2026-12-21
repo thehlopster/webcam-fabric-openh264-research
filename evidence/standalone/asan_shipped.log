@@ -1,0 +1,1332 @@
+feeding 2721 bytes as one call
+DBG BsGetUe lz=0 curbits=8c6e1000 left=-8 off=6
+DBG BsGetUe lz=3 curbits=18dc2000 left=-7 off=6
+DBG BsGetUe lz=1 curbits=6e100000 left=0 off=6
+DBG BsGetUe lz=1 curbits=70812400 left=-13 off=8
+DBG BsGetUe lz=4 curbits=08124000 left=-9 off=8
+DBG BsGetUe lz=2 curbits=24800000 left=0 off=8
+DBG BsGetUe lz=0 curbits=c2211b80 left=-13 off=12
+DBG BsGetUe lz=0 curbits=84423700 left=-12 off=12
+DBG BsGetUe lz=4 curbits=08846e00 left=-11 off=12
+DBG BsGetUe lz=4 curbits=08dc0000 left=-2 off=12
+DBG BsGetUe lz=0 curbits=b8000000 left=-9 off=14
+DBG BsGetUe lz=1 curbits=70000000 left=-8 off=14
+DBG POST1 type=7 ready=0 avail=0 end=0
+DBG POST2 type=7 ready=0 avail=0 end=0
+DBG BsGetUe lz=0 curbits=ce3c8000 left=-16 off=4
+DBG BsGetUe lz=0 curbits=9c790000 left=-15 off=4
+DBG BsGetUe lz=0 curbits=e3c80000 left=-12 off=4
+DBG BsGetUe lz=0 curbits=c7900000 left=-11 off=4
+DBG BsGetUe lz=0 curbits=8f200000 left=-10 off=4
+DBG BsGetUe lz=0 curbits=f2000000 left=-6 off=4
+DBG BsGetUe lz=0 curbits=e4000000 left=-5 off=4
+DBG BsGetUe lz=0 curbits=c8000000 left=-4 off=4
+DBG POST1 type=8 ready=0 avail=0 end=0
+DBG POST2 type=8 ready=0 avail=0 end=0
+DBG BsGetUe lz=0 curbits=ac18dc00 left=-8 off=6
+DBG BsGetUe lz=1 curbits=5831b800 left=-7 off=6
+DBG BsGetUe lz=0 curbits=c18dc000 left=-4 off=6
+DBG BsGetUe lz=0 curbits=831b8000 left=-3 off=6
+DBG BsGetUe lz=3 curbits=18dc0000 left=0 off=6
+DBG BsGetUe lz=1 curbits=6e100400 left=-9 off=8
+DBG BsGetUe lz=1 curbits=70802000 left=-6 off=8
+DBG BsGetUe lz=4 curbits=08020000 left=-2 off=8
+DBG BsGetUe lz=5 curbits=04100a00 left=-9 off=10
+[OpenH264] this = 0x0x523000000100, Warning:the pic_height_in_mbs exceeds the level limits!
+[OpenH264] this = 0x0x523000000100, Warning:the total count of mb exceeds the level limits!
+[OpenH264] this = 0x0x523000000100, Warning: max_num_ref_frames exceeds level limits!
+DBG POST1 type=15 ready=0 avail=0 end=0
+DBG POST2 type=15 ready=0 avail=0 end=0
+DBG BsGetUe lz=0 curbits=b8000409 left=-16 off=4
+DBG BsGetUe lz=1 curbits=70000812 left=-15 off=4
+DBG BsGetUe lz=0 curbits=80004090 left=-12 off=4
+DBG BsGetUe lz=1 curbits=409fb930 left=-12 off=6
+DBG BsGetUe lz=3 curbits=13f72600 left=-7 off=6
+DBG BsGetUe lz=0 curbits=fb930000 left=0 off=6
+DBG BsGetUe lz=0 curbits=f72777c8 left=-15 off=8
+DBG BsGetUe lz=0 curbits=ee4eef90 left=-14 off=8
+DBG HDR end ext=0 bits=35 left=-13
+DBG POST1 type=5 ready=0 avail=1 end=0
+DBG POST2 type=5 ready=0 avail=1 end=0
+DBG BsGetUe lz=9 curbits=00400e00 left=-16 off=4
+DBG BsGetUe lz=1 curbits=70000810 left=-13 off=6
+DBG BsGetUe lz=0 curbits=80004080 left=-10 off=6
+DBG BsGetUe lz=1 curbits=409fffc0 left=-10 off=8
+DBG BsGetUe lz=3 curbits=13fff800 left=-5 off=8
+DBG BsGetUe lz=0 curbits=fffff920 left=-14 off=10
+DBG BsGetUe lz=0 curbits=fffff240 left=-13 off=10
+DBG BsGetUe lz=0 curbits=ffffe480 left=-12 off=10
+DBG HDR end ext=1 bits=53 left=-11
+DBG CAB ENTER curtype=20 act=(nil) L(dep=0 tid=0 idr=1 fn=0 pps=0) C(dep=0 tid=0 idr=1 fn=0 pps=0 sps=0x7e36fe38ae40)
+DBG CAB FALSE
+DBG POST3 type=20 ready=0 avail=2 end=0
+[OpenH264] this = 0x0x523000000100, Info:WelsRequestMem(): memory alloc size = 256 * 64, ref list size = 4
+[OpenH264] this = 0x0x523000000100, Info:SyncPictureResolutionExt(), overall memory usage: 4249850 bytes
+DBG FLUSH avail=2
+DBG DCAU ENTER start=0 end=1 nu=2 pSpsMB=16x4 targetDq=0
+DBG DCAU slice idx=0 dq=0 target=0 rec=1 total=0
+DBG DCAU preInit dq=0 idr=1 fn=0 pSps=16x4
+DBG DCAU IRPL ret=0
+DBG WDS enter dq=0 fn=0 total=0
+DBG POS pre mb=0 pos=35 left=-13
+DBG MBI mbXy=0 x=0 y=0 w=16 lft=0 top=0 lt=0
+DBG BsGetUe lz=0 curbits=dc9ddf20 left=-13 off=8
+DBG I4S mb=0 pos=36
+DBG I4 i=0 mb=0 flag=1 best=2 final=11 nav=0
+DBG I4 i=1 mb=0 flag=0 best=8 final=8 nav=0
+DBG I4 i=2 mb=0 flag=0 best=3 final=3 nav=0
+DBG I4 i=3 mb=0 flag=0 best=8 final=8 nav=0
+DBG I4 i=4 mb=0 flag=0 best=8 final=8 nav=0
+DBG I4 i=5 mb=0 flag=0 best=8 final=8 nav=0
+DBG I4 i=6 mb=0 flag=1 best=8 final=8 nav=0
+DBG I4 i=7 mb=0 flag=1 best=8 final=8 nav=0
+DBG I4 i=8 mb=0 flag=0 best=3 final=3 nav=0
+DBG I4 i=9 mb=0 flag=0 best=8 final=8 nav=0
+DBG I4 i=10 mb=0 flag=0 best=3 final=3 nav=0
+DBG I4 i=11 mb=0 flag=0 best=8 final=8 nav=0
+DBG I4 i=12 mb=0 flag=1 best=8 final=8 nav=0
+DBG I4 i=13 mb=0 flag=1 best=8 final=8 nav=0
+DBG I4 i=14 mb=0 flag=1 best=8 final=8 nav=0
+DBG I4 i=15 mb=0 flag=1 best=8 final=8 nav=0
+DBG I4E mb=0 pos=79
+DBG BsGetUe lz=0 curbits=b81c0000 left=-1 off=12
+DBG BsGetUe lz=1 curbits=70380000 left=0 off=12
+DBG CBP mb=0 cbp=15 pos=83
+DBG BsGetUe lz=0 curbits=81c58000 left=-13 off=14
+DBG POS post mb=0 pos=364 ret=0
+DBG POS pre mb=1 pos=364 left=-12
+DBG MBI mbXy=1 x=1 y=0 w=16 lft=1 top=0 lt=0
+DBG BsGetUe lz=0 curbits=bbeefff0 left=-12 off=49
+DBG I4S mb=1 pos=365
+DBG I4 i=0 mb=1 flag=0 best=8 final=8 nav=4
+DBG I4 i=1 mb=1 flag=0 best=8 final=8 nav=4
+DBG I4 i=2 mb=1 flag=1 best=8 final=8 nav=4
+DBG I4 i=3 mb=1 flag=1 best=8 final=8 nav=4
+DBG I4 i=4 mb=1 flag=0 best=8 final=8 nav=4
+DBG I4 i=5 mb=1 flag=0 best=8 final=8 nav=4
+DBG I4 i=6 mb=1 flag=1 best=8 final=8 nav=4
+DBG I4 i=7 mb=1 flag=1 best=8 final=8 nav=4
+DBG I4 i=8 mb=1 flag=1 best=8 final=8 nav=4
+DBG I4 i=9 mb=1 flag=1 best=8 final=8 nav=4
+DBG I4 i=10 mb=1 flag=1 best=8 final=8 nav=4
+DBG I4 i=11 mb=1 flag=1 best=8 final=8 nav=4
+DBG I4 i=12 mb=1 flag=1 best=8 final=8 nav=4
+DBG I4 i=13 mb=1 flag=1 best=8 final=8 nav=4
+DBG I4 i=14 mb=1 flag=1 best=8 final=8 nav=4
+DBG I4 i=15 mb=1 flag=1 best=8 final=8 nav=4
+DBG I4E mb=1 pos=393
+DBG BsGetUe lz=0 curbits=b8772526 left=-15 off=53
+DBG BsGetUe lz=1 curbits=70ee4a4c left=-14 off=53
+DBG CBP mb=1 cbp=15 pos=397
+DBG BsGetUe lz=0 curbits=87725260 left=-11 off=53
+DBG POS post mb=1 pos=662 ret=0
+DBG POS pre mb=2 pos=662 left=-10
+DBG MBI mbXy=2 x=2 y=0 w=16 lft=1 top=0 lt=0
+DBG BsGetUe lz=0 curbits=bbeeffc0 left=-10 off=86
+DBG I4S mb=2 pos=663
+DBG I4 i=0 mb=2 flag=0 best=8 final=8 nav=4
+DBG I4 i=1 mb=2 flag=0 best=8 final=8 nav=4
+DBG I4 i=2 mb=2 flag=1 best=8 final=8 nav=4
+DBG I4 i=3 mb=2 flag=1 best=8 final=8 nav=4
+DBG I4 i=4 mb=2 flag=0 best=8 final=8 nav=4
+DBG I4 i=5 mb=2 flag=0 best=8 final=8 nav=4
+DBG I4 i=6 mb=2 flag=1 best=8 final=8 nav=4
+DBG I4 i=7 mb=2 flag=1 best=8 final=8 nav=4
+DBG I4 i=8 mb=2 flag=1 best=8 final=8 nav=4
+DBG I4 i=9 mb=2 flag=1 best=8 final=8 nav=4
+DBG I4 i=10 mb=2 flag=1 best=8 final=8 nav=4
+DBG I4 i=11 mb=2 flag=1 best=8 final=8 nav=4
+DBG I4 i=12 mb=2 flag=1 best=8 final=8 nav=4
+DBG I4 i=13 mb=2 flag=1 best=8 final=8 nav=4
+DBG I4 i=14 mb=2 flag=1 best=8 final=8 nav=4
+DBG I4 i=15 mb=2 flag=1 best=8 final=8 nav=4
+DBG I4E mb=2 pos=691
+DBG BsGetUe lz=0 curbits=b8772520 left=-13 off=90
+DBG BsGetUe lz=1 curbits=70ee4a40 left=-12 off=90
+DBG CBP mb=2 cbp=15 pos=695
+DBG BsGetUe lz=0 curbits=87725200 left=-9 off=90
+DBG POS post mb=2 pos=960 ret=0
+DBG POS pre mb=3 pos=960 left=-16
+DBG MBI mbXy=3 x=3 y=0 w=16 lft=1 top=0 lt=0
+DBG BsGetUe lz=0 curbits=bbeefffd left=-16 off=124
+DBG I4S mb=3 pos=961
+DBG I4 i=0 mb=3 flag=0 best=8 final=8 nav=4
+DBG I4 i=1 mb=3 flag=0 best=8 final=8 nav=4
+DBG I4 i=2 mb=3 flag=1 best=8 final=8 nav=4
+DBG I4 i=3 mb=3 flag=1 best=8 final=8 nav=4
+DBG I4 i=4 mb=3 flag=0 best=8 final=8 nav=4
+DBG I4 i=5 mb=3 flag=0 best=8 final=8 nav=4
+DBG I4 i=6 mb=3 flag=1 best=8 final=8 nav=4
+DBG I4 i=7 mb=3 flag=1 best=8 final=8 nav=4
+DBG I4 i=8 mb=3 flag=1 best=8 final=8 nav=4
+DBG I4 i=9 mb=3 flag=1 best=8 final=8 nav=4
+DBG I4 i=10 mb=3 flag=1 best=8 final=8 nav=4
+DBG I4 i=11 mb=3 flag=1 best=8 final=8 nav=4
+DBG I4 i=12 mb=3 flag=1 best=8 final=8 nav=4
+DBG I4 i=13 mb=3 flag=1 best=8 final=8 nav=4
+DBG I4 i=14 mb=3 flag=1 best=8 final=8 nav=4
+DBG I4 i=15 mb=3 flag=1 best=8 final=8 nav=4
+DBG I4E mb=3 pos=989
+DBG BsGetUe lz=0 curbits=b8772000 left=-3 off=126
+DBG BsGetUe lz=1 curbits=70ee4000 left=-2 off=126
+DBG CBP mb=3 cbp=15 pos=993
+DBG BsGetUe lz=0 curbits=87725272 left=-15 off=128
+DBG POS post mb=3 pos=1358 ret=0
+DBG POS pre mb=4 pos=1358 left=-10
+DBG MBI mbXy=4 x=4 y=0 w=16 lft=1 top=0 lt=0
+DBG BsGetUe lz=0 curbits=bbeefe40 left=-10 off=173
+DBG I4S mb=4 pos=1359
+DBG I4 i=0 mb=4 flag=0 best=8 final=8 nav=4
+DBG I4 i=1 mb=4 flag=0 best=8 final=8 nav=4
+DBG I4 i=2 mb=4 flag=1 best=8 final=8 nav=4
+DBG I4 i=3 mb=4 flag=1 best=8 final=8 nav=4
+DBG I4 i=4 mb=4 flag=0 best=8 final=8 nav=4
+DBG I4 i=5 mb=4 flag=0 best=8 final=8 nav=4
+DBG I4 i=6 mb=4 flag=1 best=8 final=8 nav=4
+DBG I4 i=7 mb=4 flag=1 best=8 final=8 nav=4
+DBG I4 i=8 mb=4 flag=1 best=8 final=8 nav=4
+DBG I4 i=9 mb=4 flag=1 best=8 final=8 nav=4
+DBG I4 i=10 mb=4 flag=0 best=3 final=3 nav=4
+DBG I4 i=11 mb=4 flag=0 best=8 final=8 nav=4
+DBG I4 i=12 mb=4 flag=1 best=8 final=8 nav=4
+DBG I4 i=13 mb=4 flag=1 best=8 final=8 nav=4
+DBG I4 i=14 mb=4 flag=0 best=3 final=3 nav=4
+DBG I4 i=15 mb=4 flag=0 best=8 final=8 nav=4
+DBG I4E mb=4 pos=1399
+DBG BsGetUe lz=0 curbits=b8770000 left=-1 off=177
+DBG BsGetUe lz=1 curbits=70ee0000 left=0 off=177
+DBG CBP mb=4 cbp=15 pos=1403
+DBG BsGetUe lz=0 curbits=87725270 left=-13 off=179
+DBG POS post mb=4 pos=2126 ret=0
+DBG POS pre mb=5 pos=2126 left=-10
+DBG MBI mbXy=5 x=5 y=0 w=16 lft=1 top=0 lt=0
+DBG BsGetUe lz=0 curbits=ddeeffc0 left=-10 off=269
+DBG I4S mb=5 pos=2127
+DBG I4 i=0 mb=5 flag=1 best=2 final=9 nav=4
+DBG I4 i=1 mb=5 flag=0 best=8 final=8 nav=4
+DBG I4 i=2 mb=5 flag=0 best=8 final=8 nav=4
+DBG I4 i=3 mb=5 flag=1 best=8 final=8 nav=4
+DBG I4 i=4 mb=5 flag=0 best=8 final=8 nav=4
+DBG I4 i=5 mb=5 flag=0 best=8 final=8 nav=4
+DBG I4 i=6 mb=5 flag=1 best=8 final=8 nav=4
+DBG I4 i=7 mb=5 flag=1 best=8 final=8 nav=4
+DBG I4 i=8 mb=5 flag=1 best=8 final=8 nav=4
+DBG I4 i=9 mb=5 flag=1 best=8 final=8 nav=4
+DBG I4 i=10 mb=5 flag=1 best=8 final=8 nav=4
+DBG I4 i=11 mb=5 flag=1 best=8 final=8 nav=4
+DBG I4 i=12 mb=5 flag=1 best=8 final=8 nav=4
+DBG I4 i=13 mb=5 flag=1 best=8 final=8 nav=4
+DBG I4 i=14 mb=5 flag=1 best=8 final=8 nav=4
+DBG I4 i=15 mb=5 flag=1 best=8 final=8 nav=4
+DBG I4E mb=5 pos=2155
+DBG BsGetUe lz=0 curbits=b8012018 left=-13 off=273
+DBG BsGetUe lz=1 curbits=70024030 left=-12 off=273
+DBG CBP mb=5 cbp=15 pos=2159
+DBG BsGetUe lz=0 curbits=80120180 left=-9 off=273
+DBG POS post mb=5 pos=2592 ret=0
+DBG POS pre mb=6 pos=2592 left=-16
+DBG MBI mbXy=6 x=6 y=0 w=16 lft=1 top=0 lt=0
+DBG BsGetUe lz=0 curbits=bbeefffd left=-16 off=328
+DBG I4S mb=6 pos=2593
+DBG I4 i=0 mb=6 flag=0 best=8 final=8 nav=4
+DBG I4 i=1 mb=6 flag=0 best=8 final=8 nav=4
+DBG I4 i=2 mb=6 flag=1 best=8 final=8 nav=4
+DBG I4 i=3 mb=6 flag=1 best=8 final=8 nav=4
+DBG I4 i=4 mb=6 flag=0 best=8 final=8 nav=4
+DBG I4 i=5 mb=6 flag=0 best=8 final=8 nav=4
+DBG I4 i=6 mb=6 flag=1 best=8 final=8 nav=4
+DBG I4 i=7 mb=6 flag=1 best=8 final=8 nav=4
+DBG I4 i=8 mb=6 flag=1 best=8 final=8 nav=4
+DBG I4 i=9 mb=6 flag=1 best=8 final=8 nav=4
+DBG I4 i=10 mb=6 flag=1 best=8 final=8 nav=4
+DBG I4 i=11 mb=6 flag=1 best=8 final=8 nav=4
+DBG I4 i=12 mb=6 flag=1 best=8 final=8 nav=4
+DBG I4 i=13 mb=6 flag=1 best=8 final=8 nav=4
+DBG I4 i=14 mb=6 flag=1 best=8 final=8 nav=4
+DBG I4 i=15 mb=6 flag=1 best=8 final=8 nav=4
+DBG I4E mb=6 pos=2621
+DBG BsGetUe lz=0 curbits=b8772000 left=-3 off=330
+DBG BsGetUe lz=1 curbits=70ee4000 left=-2 off=330
+DBG CBP mb=6 cbp=15 pos=2625
+DBG BsGetUe lz=0 curbits=8772527a left=-15 off=332
+DBG POS post mb=6 pos=2890 ret=0
+DBG POS pre mb=7 pos=2890 left=-14
+DBG MBI mbXy=7 x=7 y=0 w=16 lft=1 top=0 lt=0
+DBG BsGetUe lz=0 curbits=bbeefffc left=-14 off=365
+DBG I4S mb=7 pos=2891
+DBG I4 i=0 mb=7 flag=0 best=8 final=8 nav=4
+DBG I4 i=1 mb=7 flag=0 best=8 final=8 nav=4
+DBG I4 i=2 mb=7 flag=1 best=8 final=8 nav=4
+DBG I4 i=3 mb=7 flag=1 best=8 final=8 nav=4
+DBG I4 i=4 mb=7 flag=0 best=8 final=8 nav=4
+DBG I4 i=5 mb=7 flag=0 best=8 final=8 nav=4
+DBG I4 i=6 mb=7 flag=1 best=8 final=8 nav=4
+DBG I4 i=7 mb=7 flag=1 best=8 final=8 nav=4
+DBG I4 i=8 mb=7 flag=1 best=8 final=8 nav=4
+DBG I4 i=9 mb=7 flag=1 best=8 final=8 nav=4
+DBG I4 i=10 mb=7 flag=1 best=8 final=8 nav=4
+DBG I4 i=11 mb=7 flag=1 best=8 final=8 nav=4
+DBG I4 i=12 mb=7 flag=1 best=8 final=8 nav=4
+DBG I4 i=13 mb=7 flag=1 best=8 final=8 nav=4
+DBG I4 i=14 mb=7 flag=1 best=8 final=8 nav=4
+DBG I4 i=15 mb=7 flag=1 best=8 final=8 nav=4
+DBG I4E mb=7 pos=2919
+DBG BsGetUe lz=0 curbits=b8770000 left=-1 off=367
+DBG BsGetUe lz=1 curbits=70ee0000 left=0 off=367
+DBG CBP mb=7 cbp=15 pos=2923
+DBG BsGetUe lz=0 curbits=87725278 left=-13 off=369
+DBG POS post mb=7 pos=3188 ret=0
+DBG POS pre mb=8 pos=3188 left=-12
+DBG MBI mbXy=8 x=8 y=0 w=16 lft=1 top=0 lt=0
+DBG BsGetUe lz=0 curbits=bbeefff0 left=-12 off=402
+DBG I4S mb=8 pos=3189
+DBG I4 i=0 mb=8 flag=0 best=8 final=8 nav=4
+DBG I4 i=1 mb=8 flag=0 best=8 final=8 nav=4
+DBG I4 i=2 mb=8 flag=1 best=8 final=8 nav=4
+DBG I4 i=3 mb=8 flag=1 best=8 final=8 nav=4
+DBG I4 i=4 mb=8 flag=0 best=8 final=8 nav=4
+DBG I4 i=5 mb=8 flag=0 best=8 final=8 nav=4
+DBG I4 i=6 mb=8 flag=1 best=8 final=8 nav=4
+DBG I4 i=7 mb=8 flag=1 best=8 final=8 nav=4
+DBG I4 i=8 mb=8 flag=1 best=8 final=8 nav=4
+DBG I4 i=9 mb=8 flag=1 best=8 final=8 nav=4
+DBG I4 i=10 mb=8 flag=1 best=8 final=8 nav=4
+DBG I4 i=11 mb=8 flag=1 best=8 final=8 nav=4
+DBG I4 i=12 mb=8 flag=1 best=8 final=8 nav=4
+DBG I4 i=13 mb=8 flag=1 best=8 final=8 nav=4
+DBG I4 i=14 mb=8 flag=1 best=8 final=8 nav=4
+DBG I4 i=15 mb=8 flag=1 best=8 final=8 nav=4
+DBG I4E mb=8 pos=3217
+DBG BsGetUe lz=0 curbits=b8772526 left=-15 off=406
+DBG BsGetUe lz=1 curbits=70ee4a4c left=-14 off=406
+DBG CBP mb=8 cbp=15 pos=3221
+DBG BsGetUe lz=0 curbits=87725260 left=-11 off=406
+DBG POS post mb=8 pos=3486 ret=0
+DBG POS pre mb=9 pos=3486 left=-10
+DBG MBI mbXy=9 x=9 y=0 w=16 lft=1 top=0 lt=0
+DBG BsGetUe lz=0 curbits=bbeeff80 left=-10 off=439
+DBG I4S mb=9 pos=3487
+DBG I4 i=0 mb=9 flag=0 best=8 final=8 nav=4
+DBG I4 i=1 mb=9 flag=0 best=8 final=8 nav=4
+DBG I4 i=2 mb=9 flag=1 best=8 final=8 nav=4
+DBG I4 i=3 mb=9 flag=1 best=8 final=8 nav=4
+DBG I4 i=4 mb=9 flag=0 best=8 final=8 nav=4
+DBG I4 i=5 mb=9 flag=0 best=8 final=8 nav=4
+DBG I4 i=6 mb=9 flag=1 best=8 final=8 nav=4
+DBG I4 i=7 mb=9 flag=1 best=8 final=8 nav=4
+DBG I4 i=8 mb=9 flag=1 best=8 final=8 nav=4
+DBG I4 i=9 mb=9 flag=1 best=8 final=8 nav=4
+DBG I4 i=10 mb=9 flag=1 best=8 final=8 nav=4
+DBG I4 i=11 mb=9 flag=1 best=8 final=8 nav=4
+DBG I4 i=12 mb=9 flag=0 best=3 final=3 nav=4
+DBG I4 i=13 mb=9 flag=0 best=8 final=8 nav=4
+DBG I4 i=14 mb=9 flag=0 best=8 final=8 nav=4
+DBG I4 i=15 mb=9 flag=1 best=8 final=8 nav=4
+DBG I4E mb=9 pos=3524
+DBG BsGetUe lz=0 curbits=b8772000 left=-4 off=443
+DBG BsGetUe lz=1 curbits=70ee4000 left=-3 off=443
+DBG CBP mb=9 cbp=15 pos=3528
+DBG BsGetUe lz=0 curbits=87720000 left=0 off=443
+DBG POS post mb=9 pos=4224 ret=0
+DBG POS pre mb=10 pos=4224 left=-16
+DBG MBI mbXy=10 x=10 y=0 w=16 lft=1 top=0 lt=0
+DBG BsGetUe lz=0 curbits=bbeef9bb left=-16 off=532
+DBG I4S mb=10 pos=4225
+DBG I4 i=0 mb=10 flag=0 best=8 final=8 nav=4
+DBG I4 i=1 mb=10 flag=0 best=8 final=8 nav=4
+DBG I4 i=2 mb=10 flag=1 best=8 final=8 nav=4
+DBG I4 i=3 mb=10 flag=1 best=8 final=8 nav=4
+DBG I4 i=4 mb=10 flag=0 best=8 final=8 nav=4
+DBG I4 i=5 mb=10 flag=0 best=8 final=8 nav=4
+DBG I4 i=6 mb=10 flag=1 best=8 final=8 nav=4
+DBG I4 i=7 mb=10 flag=1 best=8 final=8 nav=4
+DBG I4 i=8 mb=10 flag=0 best=3 final=3 nav=4
+DBG I4 i=9 mb=10 flag=0 best=8 final=8 nav=4
+DBG I4 i=10 mb=10 flag=0 best=8 final=8 nav=4
+DBG I4 i=11 mb=10 flag=1 best=8 final=8 nav=4
+DBG I4 i=12 mb=10 flag=1 best=8 final=8 nav=4
+DBG I4 i=13 mb=10 flag=1 best=8 final=8 nav=4
+DBG I4 i=14 mb=10 flag=1 best=8 final=8 nav=4
+DBG I4 i=15 mb=10 flag=1 best=8 final=8 nav=4
+DBG I4E mb=10 pos=4262
+DBG BsGetUe lz=0 curbits=b8772500 left=-10 off=536
+DBG BsGetUe lz=1 curbits=70ee4a00 left=-9 off=536
+DBG CBP mb=10 cbp=15 pos=4266
+DBG BsGetUe lz=0 curbits=87725000 left=-6 off=536
+DBG POS post mb=10 pos=4832 ret=0
+DBG POS pre mb=11 pos=4832 left=-16
+DBG MBI mbXy=11 x=11 y=0 w=16 lft=1 top=0 lt=0
+DBG BsGetUe lz=0 curbits=bbeefffd left=-16 off=608
+DBG I4S mb=11 pos=4833
+DBG I4 i=0 mb=11 flag=0 best=8 final=8 nav=4
+DBG I4 i=1 mb=11 flag=0 best=8 final=8 nav=4
+DBG I4 i=2 mb=11 flag=1 best=8 final=8 nav=4
+DBG I4 i=3 mb=11 flag=1 best=8 final=8 nav=4
+DBG I4 i=4 mb=11 flag=0 best=8 final=8 nav=4
+DBG I4 i=5 mb=11 flag=0 best=8 final=8 nav=4
+DBG I4 i=6 mb=11 flag=1 best=8 final=8 nav=4
+DBG I4 i=7 mb=11 flag=1 best=8 final=8 nav=4
+DBG I4 i=8 mb=11 flag=1 best=8 final=8 nav=4
+DBG I4 i=9 mb=11 flag=1 best=8 final=8 nav=4
+DBG I4 i=10 mb=11 flag=1 best=8 final=8 nav=4
+DBG I4 i=11 mb=11 flag=1 best=8 final=8 nav=4
+DBG I4 i=12 mb=11 flag=1 best=8 final=8 nav=4
+DBG I4 i=13 mb=11 flag=1 best=8 final=8 nav=4
+DBG I4 i=14 mb=11 flag=1 best=8 final=8 nav=4
+DBG I4 i=15 mb=11 flag=1 best=8 final=8 nav=4
+DBG I4E mb=11 pos=4861
+DBG BsGetUe lz=0 curbits=b8774000 left=-3 off=610
+DBG BsGetUe lz=1 curbits=70ee8000 left=-2 off=610
+DBG CBP mb=11 cbp=15 pos=4865
+DBG BsGetUe lz=0 curbits=8774a4e4 left=-15 off=612
+DBG POS post mb=11 pos=5129 ret=0
+DBG POS pre mb=12 pos=5129 left=-15
+DBG MBI mbXy=12 x=12 y=0 w=16 lft=1 top=0 lt=0
+DBG BsGetUe lz=0 curbits=bbeefffc left=-15 off=645
+DBG I4S mb=12 pos=5130
+DBG I4 i=0 mb=12 flag=0 best=8 final=8 nav=4
+DBG I4 i=1 mb=12 flag=0 best=8 final=8 nav=4
+DBG I4 i=2 mb=12 flag=1 best=8 final=8 nav=4
+DBG I4 i=3 mb=12 flag=1 best=8 final=8 nav=4
+DBG I4 i=4 mb=12 flag=0 best=8 final=8 nav=4
+DBG I4 i=5 mb=12 flag=0 best=8 final=8 nav=4
+DBG I4 i=6 mb=12 flag=1 best=8 final=8 nav=4
+DBG I4 i=7 mb=12 flag=1 best=8 final=8 nav=4
+DBG I4 i=8 mb=12 flag=1 best=8 final=8 nav=4
+DBG I4 i=9 mb=12 flag=1 best=8 final=8 nav=4
+DBG I4 i=10 mb=12 flag=1 best=8 final=8 nav=4
+DBG I4 i=11 mb=12 flag=1 best=8 final=8 nav=4
+DBG I4 i=12 mb=12 flag=1 best=8 final=8 nav=4
+DBG I4 i=13 mb=12 flag=1 best=8 final=8 nav=4
+DBG I4 i=14 mb=12 flag=1 best=8 final=8 nav=4
+DBG I4 i=15 mb=12 flag=1 best=8 final=8 nav=4
+DBG I4E mb=12 pos=5158
+DBG BsGetUe lz=0 curbits=b8770000 left=-2 off=647
+DBG BsGetUe lz=1 curbits=70ee0000 left=-1 off=647
+DBG CBP mb=12 cbp=15 pos=5162
+DBG BsGetUe lz=0 curbits=87725270 left=-14 off=649
+DBG POS post mb=12 pos=5427 ret=0
+DBG POS pre mb=13 pos=5427 left=-13
+DBG MBI mbXy=13 x=13 y=0 w=16 lft=1 top=0 lt=0
+DBG BsGetUe lz=0 curbits=bbeefff8 left=-13 off=682
+DBG I4S mb=13 pos=5428
+DBG I4 i=0 mb=13 flag=0 best=8 final=8 nav=4
+DBG I4 i=1 mb=13 flag=0 best=8 final=8 nav=4
+DBG I4 i=2 mb=13 flag=1 best=8 final=8 nav=4
+DBG I4 i=3 mb=13 flag=1 best=8 final=8 nav=4
+DBG I4 i=4 mb=13 flag=0 best=8 final=8 nav=4
+DBG I4 i=5 mb=13 flag=0 best=8 final=8 nav=4
+DBG I4 i=6 mb=13 flag=1 best=8 final=8 nav=4
+DBG I4 i=7 mb=13 flag=1 best=8 final=8 nav=4
+DBG I4 i=8 mb=13 flag=1 best=8 final=8 nav=4
+DBG I4 i=9 mb=13 flag=1 best=8 final=8 nav=4
+DBG I4 i=10 mb=13 flag=1 best=8 final=8 nav=4
+DBG I4 i=11 mb=13 flag=1 best=8 final=8 nav=4
+DBG I4 i=12 mb=13 flag=1 best=8 final=8 nav=4
+DBG I4 i=13 mb=13 flag=1 best=8 final=8 nav=4
+DBG I4 i=14 mb=13 flag=1 best=8 final=8 nav=4
+DBG I4 i=15 mb=13 flag=1 best=8 final=8 nav=4
+DBG I4E mb=13 pos=5456
+DBG BsGetUe lz=0 curbits=b8770000 left=0 off=684
+DBG BsGetUe lz=1 curbits=70ee4a4e left=-15 off=686
+DBG CBP mb=13 cbp=15 pos=5460
+DBG BsGetUe lz=0 curbits=87725270 left=-12 off=686
+DBG POS post mb=13 pos=5725 ret=0
+DBG POS pre mb=14 pos=5725 left=-11
+DBG MBI mbXy=14 x=14 y=0 w=16 lft=1 top=0 lt=0
+DBG BsGetUe lz=0 curbits=bbeeffe0 left=-11 off=719
+DBG I4S mb=14 pos=5726
+DBG I4 i=0 mb=14 flag=0 best=8 final=8 nav=4
+DBG I4 i=1 mb=14 flag=0 best=8 final=8 nav=4
+DBG I4 i=2 mb=14 flag=1 best=8 final=8 nav=4
+DBG I4 i=3 mb=14 flag=1 best=8 final=8 nav=4
+DBG I4 i=4 mb=14 flag=0 best=8 final=8 nav=4
+DBG I4 i=5 mb=14 flag=0 best=8 final=8 nav=4
+DBG I4 i=6 mb=14 flag=1 best=8 final=8 nav=4
+DBG I4 i=7 mb=14 flag=1 best=8 final=8 nav=4
+DBG I4 i=8 mb=14 flag=1 best=8 final=8 nav=4
+DBG I4 i=9 mb=14 flag=1 best=8 final=8 nav=4
+DBG I4 i=10 mb=14 flag=1 best=8 final=8 nav=4
+DBG I4 i=11 mb=14 flag=1 best=8 final=8 nav=4
+DBG I4 i=12 mb=14 flag=1 best=8 final=8 nav=4
+DBG I4 i=13 mb=14 flag=1 best=8 final=8 nav=4
+DBG I4 i=14 mb=14 flag=1 best=8 final=8 nav=4
+DBG I4 i=15 mb=14 flag=1 best=8 final=8 nav=4
+DBG I4E mb=14 pos=5754
+DBG BsGetUe lz=0 curbits=b8772524 left=-14 off=723
+DBG BsGetUe lz=1 curbits=70ee4a48 left=-13 off=723
+DBG CBP mb=14 cbp=15 pos=5758
+DBG BsGetUe lz=0 curbits=87725240 left=-10 off=723
+DBG POS post mb=14 pos=6318 ret=0
+DBG POS pre mb=15 pos=6318 left=-10
+DBG MBI mbXy=15 x=15 y=0 w=16 lft=1 top=0 lt=0
+DBG BsGetUe lz=0 curbits=bbeeff80 left=-10 off=793
+DBG I4S mb=15 pos=6319
+DBG I4 i=0 mb=15 flag=0 best=8 final=8 nav=4
+DBG I4 i=1 mb=15 flag=0 best=8 final=8 nav=4
+DBG I4 i=2 mb=15 flag=1 best=8 final=8 nav=4
+DBG I4 i=3 mb=15 flag=1 best=8 final=8 nav=4
+DBG I4 i=4 mb=15 flag=0 best=8 final=8 nav=4
+DBG I4 i=5 mb=15 flag=0 best=8 final=8 nav=4
+DBG I4 i=6 mb=15 flag=1 best=8 final=8 nav=4
+DBG I4 i=7 mb=15 flag=1 best=8 final=8 nav=4
+DBG I4 i=8 mb=15 flag=1 best=8 final=8 nav=4
+DBG I4 i=9 mb=15 flag=1 best=8 final=8 nav=4
+DBG I4 i=10 mb=15 flag=1 best=8 final=8 nav=4
+DBG I4 i=11 mb=15 flag=1 best=8 final=8 nav=4
+DBG I4 i=12 mb=15 flag=0 best=3 final=3 nav=4
+DBG I4 i=13 mb=15 flag=0 best=8 final=8 nav=4
+DBG I4 i=14 mb=15 flag=0 best=8 final=8 nav=4
+DBG I4 i=15 mb=15 flag=1 best=8 final=8 nav=4
+DBG I4E mb=15 pos=6356
+DBG BsGetUe lz=0 curbits=b8772000 left=-4 off=797
+DBG BsGetUe lz=1 curbits=70ee4000 left=-3 off=797
+DBG CBP mb=15 cbp=15 pos=6360
+DBG BsGetUe lz=0 curbits=87720000 left=0 off=797
+DBG POS post mb=15 pos=7065 ret=0
+DBG POS pre mb=16 pos=7065 left=-15
+DBG MBI mbXy=16 x=0 y=1 w=16 lft=0 top=1 lt=0
+DBG BsGetUe lz=0 curbits=9393f938 left=-15 off=887
+DBG I4S mb=16 pos=7066
+DBG I4 i=0 mb=16 flag=0 best=3 final=3 nav=1
+DBG I4 i=1 mb=16 flag=0 best=8 final=8 nav=1
+DBG I4 i=2 mb=16 flag=0 best=3 final=3 nav=1
+DBG I4 i=3 mb=16 flag=0 best=8 final=8 nav=1
+DBG I4 i=4 mb=16 flag=1 best=8 final=8 nav=1
+DBG I4 i=5 mb=16 flag=1 best=8 final=8 nav=1
+DBG I4 i=6 mb=16 flag=1 best=8 final=8 nav=1
+DBG I4 i=7 mb=16 flag=1 best=8 final=8 nav=1
+DBG I4 i=8 mb=16 flag=0 best=3 final=3 nav=1
+DBG I4 i=9 mb=16 flag=0 best=8 final=8 nav=1
+DBG I4 i=10 mb=16 flag=0 best=3 final=3 nav=1
+DBG I4 i=11 mb=16 flag=0 best=8 final=8 nav=1
+DBG I4 i=12 mb=16 flag=1 best=8 final=8 nav=1
+DBG I4 i=13 mb=16 flag=1 best=8 final=8 nav=1
+DBG I4 i=14 mb=16 flag=1 best=8 final=8 nav=1
+DBG I4 i=15 mb=16 flag=1 best=8 final=8 nav=1
+DBG I4E mb=16 pos=7106
+DBG BsGetUe lz=0 curbits=b9e70800 left=-6 off=891
+DBG BsGetUe lz=1 curbits=73ce1000 left=-5 off=891
+DBG CBP mb=16 cbp=15 pos=7110
+DBG BsGetUe lz=0 curbits=9e708000 left=-2 off=891
+DBG POS post mb=16 pos=7358 ret=0
+DBG POS pre mb=17 pos=7358 left=-10
+DBG MBI mbXy=17 x=1 y=1 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2e580740 left=-10 off=923
+DBG BsGetUe lz=0 curbits=cb00e800 left=-5 off=923
+DBG BsGetUe lz=0 curbits=9601d000 left=-4 off=923
+DBG POS post mb=17 pos=7381 ret=0
+DBG POS pre mb=18 pos=7381 left=-11
+DBG MBI mbXy=18 x=2 y=1 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=0 curbits=bdfef780 left=-11 off=926
+DBG I4S mb=18 pos=7382
+DBG I4 i=0 mb=18 flag=0 best=8 final=8 nav=7
+DBG I4 i=1 mb=18 flag=1 best=8 final=8 nav=7
+DBG I4 i=2 mb=18 flag=0 best=8 final=8 nav=7
+DBG I4 i=3 mb=18 flag=1 best=8 final=8 nav=7
+DBG I4 i=4 mb=18 flag=1 best=8 final=8 nav=7
+DBG I4 i=5 mb=18 flag=1 best=8 final=8 nav=7
+DBG I4 i=6 mb=18 flag=1 best=8 final=8 nav=7
+DBG I4 i=7 mb=18 flag=1 best=8 final=8 nav=7
+DBG I4 i=8 mb=18 flag=0 best=8 final=8 nav=7
+DBG I4 i=9 mb=18 flag=1 best=8 final=8 nav=7
+DBG I4 i=10 mb=18 flag=0 best=8 final=8 nav=7
+DBG I4 i=11 mb=18 flag=1 best=8 final=8 nav=7
+DBG I4 i=12 mb=18 flag=0 best=3 final=3 nav=7
+DBG I4 i=13 mb=18 flag=0 best=8 final=8 nav=7
+DBG I4 i=14 mb=18 flag=0 best=8 final=8 nav=7
+DBG I4 i=15 mb=18 flag=1 best=8 final=8 nav=7
+DBG I4E mb=18 pos=7419
+DBG BsGetUe lz=0 curbits=bae50800 left=-5 off=930
+DBG BsGetUe lz=1 curbits=75ca1000 left=-4 off=930
+DBG CBP mb=18 cbp=15 pos=7423
+DBG BsGetUe lz=0 curbits=ae508000 left=-1 off=930
+DBG POS post mb=18 pos=8115 ret=0
+DBG POS pre mb=19 pos=8115 left=-13
+DBG MBI mbXy=19 x=3 y=1 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=0 curbits=ff9bbfe8 left=-13 off=1018
+DBG I4S mb=19 pos=8116
+DBG I4 i=0 mb=19 flag=1 best=8 final=8 nav=7
+DBG I4 i=1 mb=19 flag=1 best=8 final=8 nav=7
+DBG I4 i=2 mb=19 flag=1 best=8 final=8 nav=7
+DBG I4 i=3 mb=19 flag=1 best=8 final=8 nav=7
+DBG I4 i=4 mb=19 flag=1 best=8 final=8 nav=7
+DBG I4 i=5 mb=19 flag=1 best=8 final=8 nav=7
+DBG I4 i=6 mb=19 flag=1 best=8 final=8 nav=7
+DBG I4 i=7 mb=19 flag=1 best=8 final=8 nav=7
+DBG I4 i=8 mb=19 flag=0 best=3 final=3 nav=7
+DBG I4 i=9 mb=19 flag=0 best=8 final=8 nav=7
+DBG I4 i=10 mb=19 flag=0 best=8 final=8 nav=7
+DBG I4 i=11 mb=19 flag=1 best=8 final=8 nav=7
+DBG I4 i=12 mb=19 flag=1 best=8 final=8 nav=7
+DBG I4 i=13 mb=19 flag=1 best=8 final=8 nav=7
+DBG I4 i=14 mb=19 flag=1 best=8 final=8 nav=7
+DBG I4 i=15 mb=19 flag=1 best=8 final=8 nav=7
+DBG I4E mb=19 pos=8141
+DBG BsGetUe lz=0 curbits=b93d4000 left=-3 off=1020
+DBG BsGetUe lz=1 curbits=727a8000 left=-2 off=1020
+DBG CBP mb=19 cbp=15 pos=8145
+DBG BsGetUe lz=0 curbits=93d401e8 left=-15 off=1022
+DBG POS post mb=19 pos=8715 ret=0
+DBG POS pre mb=20 pos=8715 left=-13
+DBG MBI mbXy=20 x=4 y=1 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2e560500 left=-13 off=1093
+DBG BsGetUe lz=0 curbits=cac0a000 left=-8 off=1093
+DBG BsGetUe lz=0 curbits=95814000 left=-7 off=1093
+DBG POS post mb=20 pos=8744 ret=0
+DBG POS pre mb=21 pos=8744 left=-16
+DBG MBI mbXy=21 x=5 y=1 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2e79e5cf left=-16 off=1097
+DBG BsGetUe lz=0 curbits=cf3cb9e0 left=-11 off=1097
+DBG BsGetUe lz=0 curbits=9e7973c0 left=-10 off=1097
+DBG POS post mb=21 pos=8763 ret=0
+DBG POS pre mb=22 pos=8763 left=-13
+DBG MBI mbXy=22 x=6 y=1 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2e79f7b8 left=-13 off=1099
+DBG BsGetUe lz=0 curbits=cf3ef700 left=-8 off=1099
+DBG BsGetUe lz=0 curbits=9e7dee00 left=-7 off=1099
+DBG POS post mb=22 pos=8782 ret=0
+DBG POS pre mb=23 pos=8782 left=-10
+DBG MBI mbXy=23 x=7 y=1 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=0 curbits=bdfef7c0 left=-10 off=1101
+DBG I4S mb=23 pos=8783
+DBG I4 i=0 mb=23 flag=0 best=8 final=8 nav=7
+DBG I4 i=1 mb=23 flag=1 best=8 final=8 nav=7
+DBG I4 i=2 mb=23 flag=0 best=8 final=8 nav=7
+DBG I4 i=3 mb=23 flag=1 best=8 final=8 nav=7
+DBG I4 i=4 mb=23 flag=1 best=8 final=8 nav=7
+DBG I4 i=5 mb=23 flag=1 best=8 final=8 nav=7
+DBG I4 i=6 mb=23 flag=1 best=8 final=8 nav=7
+DBG I4 i=7 mb=23 flag=1 best=8 final=8 nav=7
+DBG I4 i=8 mb=23 flag=0 best=8 final=8 nav=7
+DBG I4 i=9 mb=23 flag=1 best=8 final=8 nav=7
+DBG I4 i=10 mb=23 flag=0 best=8 final=8 nav=7
+DBG I4 i=11 mb=23 flag=1 best=8 final=8 nav=7
+DBG I4 i=12 mb=23 flag=1 best=8 final=8 nav=7
+DBG I4 i=13 mb=23 flag=1 best=8 final=8 nav=7
+DBG I4 i=14 mb=23 flag=1 best=8 final=8 nav=7
+DBG I4 i=15 mb=23 flag=1 best=8 final=8 nav=7
+DBG I4E mb=23 pos=8811
+DBG BsGetUe lz=0 curbits=bae50ee0 left=-13 off=1105
+DBG BsGetUe lz=1 curbits=75ca1dc0 left=-12 off=1105
+DBG CBP mb=23 cbp=15 pos=8815
+DBG BsGetUe lz=0 curbits=ae50ee00 left=-9 off=1105
+DBG POS post mb=23 pos=9366 ret=0
+DBG POS pre mb=24 pos=9366 left=-10
+DBG MBI mbXy=24 x=8 y=1 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=0 curbits=fff9bbc0 left=-10 off=1174
+DBG I4S mb=24 pos=9367
+DBG I4 i=0 mb=24 flag=1 best=8 final=8 nav=7
+DBG I4 i=1 mb=24 flag=1 best=8 final=8 nav=7
+DBG I4 i=2 mb=24 flag=1 best=8 final=8 nav=7
+DBG I4 i=3 mb=24 flag=1 best=8 final=8 nav=7
+DBG I4 i=4 mb=24 flag=1 best=8 final=8 nav=7
+DBG I4 i=5 mb=24 flag=1 best=8 final=8 nav=7
+DBG I4 i=6 mb=24 flag=1 best=8 final=8 nav=7
+DBG I4 i=7 mb=24 flag=1 best=8 final=8 nav=7
+DBG I4 i=8 mb=24 flag=1 best=8 final=8 nav=7
+DBG I4 i=9 mb=24 flag=1 best=8 final=8 nav=7
+DBG I4 i=10 mb=24 flag=1 best=8 final=8 nav=7
+DBG I4 i=11 mb=24 flag=1 best=8 final=8 nav=7
+DBG I4 i=12 mb=24 flag=0 best=3 final=3 nav=7
+DBG I4 i=13 mb=24 flag=0 best=8 final=8 nav=7
+DBG I4 i=14 mb=24 flag=0 best=8 final=8 nav=7
+DBG I4 i=15 mb=24 flag=1 best=8 final=8 nav=7
+DBG I4E mb=24 pos=9392
+DBG BsGetUe lz=0 curbits=b93d0000 left=0 off=1176
+DBG BsGetUe lz=1 curbits=727a8772 left=-15 off=1178
+DBG CBP mb=24 cbp=15 pos=9396
+DBG BsGetUe lz=0 curbits=93d43b90 left=-12 off=1178
+DBG POS post mb=24 pos=10095 ret=0
+DBG POS pre mb=25 pos=10095 left=-9
+DBG MBI mbXy=25 x=9 y=1 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=0 curbits=ffffde80 left=-9 off=1265
+DBG I4S mb=25 pos=10096
+DBG I4 i=0 mb=25 flag=1 best=8 final=8 nav=7
+DBG I4 i=1 mb=25 flag=1 best=8 final=8 nav=7
+DBG I4 i=2 mb=25 flag=1 best=8 final=8 nav=7
+DBG I4 i=3 mb=25 flag=1 best=8 final=8 nav=7
+DBG I4 i=4 mb=25 flag=1 best=8 final=8 nav=7
+DBG I4 i=5 mb=25 flag=1 best=8 final=8 nav=7
+DBG I4 i=6 mb=25 flag=1 best=8 final=8 nav=7
+DBG I4 i=7 mb=25 flag=1 best=8 final=8 nav=7
+DBG I4 i=8 mb=25 flag=1 best=8 final=8 nav=7
+DBG I4 i=9 mb=25 flag=1 best=8 final=8 nav=7
+DBG I4 i=10 mb=25 flag=1 best=8 final=8 nav=7
+DBG I4 i=11 mb=25 flag=1 best=8 final=8 nav=7
+DBG I4 i=12 mb=25 flag=1 best=8 final=8 nav=7
+DBG I4 i=13 mb=25 flag=1 best=8 final=8 nav=7
+DBG I4 i=14 mb=25 flag=1 best=8 final=8 nav=7
+DBG I4 i=15 mb=25 flag=1 best=8 final=8 nav=7
+DBG I4E mb=25 pos=10112
+DBG BsGetUe lz=0 curbits=bdbc6e00 left=-8 off=1267
+DBG BsGetUe lz=1 curbits=7b78dc00 left=-7 off=1267
+DBG CBP mb=25 cbp=15 pos=10116
+DBG BsGetUe lz=0 curbits=dbc6e000 left=-4 off=1267
+DBG POS post mb=25 pos=10424 ret=0
+DBG POS pre mb=26 pos=10424 left=-16
+DBG MBI mbXy=26 x=10 y=1 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2e4c152e left=-16 off=1307
+DBG BsGetUe lz=0 curbits=c982a5c0 left=-11 off=1307
+DBG BsGetUe lz=0 curbits=93054b80 left=-10 off=1307
+DBG POS post mb=26 pos=10448 ret=0
+DBG POS pre mb=27 pos=10448 left=-16
+DBG MBI mbXy=27 x=11 y=1 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2e778470 left=-16 off=1310
+DBG BsGetUe lz=0 curbits=cef08e00 left=-11 off=1310
+DBG BsGetUe lz=0 curbits=9de11c00 left=-10 off=1310
+DBG POS post mb=27 pos=10465 ret=0
+DBG POS pre mb=28 pos=10465 left=-15
+DBG MBI mbXy=28 x=12 y=1 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=4 curbits=08e00380 left=-15 off=1312
+DBG BsGetUe lz=0 curbits=c0070000 left=-6 off=1312
+DBG BsGetUe lz=0 curbits=800e0000 left=-5 off=1312
+DBG POS post mb=28 pos=10724 ret=0
+DBG POS pre mb=29 pos=10724 left=-12
+DBG MBI mbXy=29 x=13 y=1 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=0 curbits=bdfef7e0 left=-12 off=1344
+DBG I4S mb=29 pos=10725
+DBG I4 i=0 mb=29 flag=0 best=8 final=8 nav=7
+DBG I4 i=1 mb=29 flag=1 best=8 final=8 nav=7
+DBG I4 i=2 mb=29 flag=0 best=8 final=8 nav=7
+DBG I4 i=3 mb=29 flag=1 best=8 final=8 nav=7
+DBG I4 i=4 mb=29 flag=1 best=8 final=8 nav=7
+DBG I4 i=5 mb=29 flag=1 best=8 final=8 nav=7
+DBG I4 i=6 mb=29 flag=1 best=8 final=8 nav=7
+DBG I4 i=7 mb=29 flag=1 best=8 final=8 nav=7
+DBG I4 i=8 mb=29 flag=0 best=8 final=8 nav=7
+DBG I4 i=9 mb=29 flag=1 best=8 final=8 nav=7
+DBG I4 i=10 mb=29 flag=0 best=8 final=8 nav=7
+DBG I4 i=11 mb=29 flag=1 best=8 final=8 nav=7
+DBG I4 i=12 mb=29 flag=1 best=8 final=8 nav=7
+DBG I4 i=13 mb=29 flag=1 best=8 final=8 nav=7
+DBG I4 i=14 mb=29 flag=0 best=3 final=3 nav=7
+DBG I4 i=15 mb=29 flag=0 best=8 final=8 nav=7
+DBG I4E mb=29 pos=10759
+DBG BsGetUe lz=0 curbits=bae50e80 left=-9 off=1348
+DBG BsGetUe lz=1 curbits=75ca1d00 left=-8 off=1348
+DBG CBP mb=29 cbp=15 pos=10763
+DBG BsGetUe lz=0 curbits=ae50e800 left=-5 off=1348
+DBG POS post mb=29 pos=11479 ret=0
+DBG POS pre mb=30 pos=11479 left=-9
+DBG MBI mbXy=30 x=14 y=1 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=0 curbits=9bbcdd80 left=-9 off=1438
+DBG I4S mb=30 pos=11480
+DBG I4 i=0 mb=30 flag=0 best=3 final=3 nav=7
+DBG I4 i=1 mb=30 flag=0 best=8 final=8 nav=7
+DBG I4 i=2 mb=30 flag=0 best=8 final=8 nav=7
+DBG I4 i=3 mb=30 flag=1 best=8 final=8 nav=7
+DBG I4 i=4 mb=30 flag=0 best=3 final=3 nav=7
+DBG I4 i=5 mb=30 flag=0 best=8 final=8 nav=7
+DBG I4 i=6 mb=30 flag=0 best=8 final=8 nav=7
+DBG I4 i=7 mb=30 flag=1 best=8 final=8 nav=7
+DBG I4 i=8 mb=30 flag=1 best=8 final=8 nav=7
+DBG I4 i=9 mb=30 flag=1 best=8 final=8 nav=7
+DBG I4 i=10 mb=30 flag=1 best=8 final=8 nav=7
+DBG I4 i=11 mb=30 flag=1 best=8 final=8 nav=7
+DBG I4 i=12 mb=30 flag=1 best=8 final=8 nav=7
+DBG I4 i=13 mb=30 flag=1 best=8 final=8 nav=7
+DBG I4 i=14 mb=30 flag=1 best=8 final=8 nav=7
+DBG I4 i=15 mb=30 flag=1 best=8 final=8 nav=7
+DBG I4E mb=30 pos=11514
+DBG BsGetUe lz=0 curbits=b800e000 left=-6 off=1442
+DBG BsGetUe lz=1 curbits=7001c000 left=-5 off=1442
+DBG CBP mb=30 cbp=15 pos=11518
+DBG BsGetUe lz=0 curbits=800e0000 left=-2 off=1442
+DBG POS post mb=30 pos=11945 ret=0
+DBG POS pre mb=31 pos=11945 left=-15
+DBG MBI mbXy=31 x=15 y=1 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2eec2b26 left=-15 off=1497
+DBG BsGetUe lz=0 curbits=dd8564c0 left=-10 off=1497
+DBG BsGetUe lz=0 curbits=bb0ac980 left=-9 off=1497
+DBG POS post mb=31 pos=11968 ret=0
+DBG POS pre mb=32 pos=11968 left=-16
+DBG MBI mbXy=32 x=0 y=2 w=16 lft=0 top=1 lt=0
+DBG BsGetUe lz=0 curbits=9393f939 left=-16 off=1500
+DBG I4S mb=32 pos=11969
+DBG I4 i=0 mb=32 flag=0 best=3 final=3 nav=1
+DBG I4 i=1 mb=32 flag=0 best=8 final=8 nav=1
+DBG I4 i=2 mb=32 flag=0 best=3 final=3 nav=1
+DBG I4 i=3 mb=32 flag=0 best=8 final=8 nav=1
+DBG I4 i=4 mb=32 flag=1 best=8 final=8 nav=1
+DBG I4 i=5 mb=32 flag=1 best=8 final=8 nav=1
+DBG I4 i=6 mb=32 flag=1 best=8 final=8 nav=1
+DBG I4 i=7 mb=32 flag=1 best=8 final=8 nav=1
+DBG I4 i=8 mb=32 flag=0 best=3 final=3 nav=1
+DBG I4 i=9 mb=32 flag=0 best=8 final=8 nav=1
+DBG I4 i=10 mb=32 flag=0 best=3 final=3 nav=1
+DBG I4 i=11 mb=32 flag=0 best=8 final=8 nav=1
+DBG I4 i=12 mb=32 flag=1 best=8 final=8 nav=1
+DBG I4 i=13 mb=32 flag=1 best=8 final=8 nav=1
+DBG I4 i=14 mb=32 flag=1 best=8 final=8 nav=1
+DBG I4 i=15 mb=32 flag=1 best=8 final=8 nav=1
+DBG I4E mb=32 pos=12009
+DBG BsGetUe lz=0 curbits=b9e70800 left=-7 off=1504
+DBG BsGetUe lz=1 curbits=73ce1000 left=-6 off=1504
+DBG CBP mb=32 cbp=15 pos=12013
+DBG BsGetUe lz=0 curbits=9e708000 left=-3 off=1504
+DBG POS post mb=32 pos=12560 ret=0
+DBG POS pre mb=33 pos=12560 left=-16
+DBG MBI mbXy=33 x=1 y=2 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=0 curbits=93bddfff left=-16 off=1574
+DBG I4S mb=33 pos=12561
+DBG I4 i=0 mb=33 flag=0 best=3 final=3 nav=7
+DBG I4 i=1 mb=33 flag=0 best=8 final=8 nav=7
+DBG I4 i=2 mb=33 flag=0 best=8 final=8 nav=7
+DBG I4 i=3 mb=33 flag=1 best=8 final=8 nav=7
+DBG I4 i=4 mb=33 flag=0 best=8 final=8 nav=7
+DBG I4 i=5 mb=33 flag=0 best=8 final=8 nav=7
+DBG I4 i=6 mb=33 flag=1 best=8 final=8 nav=7
+DBG I4 i=7 mb=33 flag=1 best=8 final=8 nav=7
+DBG I4 i=8 mb=33 flag=1 best=8 final=8 nav=7
+DBG I4 i=9 mb=33 flag=1 best=8 final=8 nav=7
+DBG I4 i=10 mb=33 flag=1 best=8 final=8 nav=7
+DBG I4 i=11 mb=33 flag=1 best=8 final=8 nav=7
+DBG I4 i=12 mb=33 flag=1 best=8 final=8 nav=7
+DBG I4 i=13 mb=33 flag=1 best=8 final=8 nav=7
+DBG I4 i=14 mb=33 flag=1 best=8 final=8 nav=7
+DBG I4 i=15 mb=33 flag=1 best=8 final=8 nav=7
+DBG I4E mb=33 pos=12592
+DBG BsGetUe lz=0 curbits=b9fc0000 left=0 off=1576
+DBG BsGetUe lz=1 curbits=73f817a8 left=-15 off=1578
+DBG CBP mb=33 cbp=15 pos=12596
+DBG BsGetUe lz=0 curbits=9fc0bd40 left=-12 off=1578
+DBG POS post mb=33 pos=13281 ret=0
+DBG POS pre mb=34 pos=13281 left=-15
+DBG MBI mbXy=34 x=2 y=2 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=0 curbits=e6ff7bfc left=-15 off=1664
+DBG I4S mb=34 pos=13282
+DBG I4 i=0 mb=34 flag=1 best=8 final=8 nav=7
+DBG I4 i=1 mb=34 flag=1 best=8 final=8 nav=7
+DBG I4 i=2 mb=34 flag=0 best=3 final=3 nav=7
+DBG I4 i=3 mb=34 flag=0 best=8 final=8 nav=7
+DBG I4 i=4 mb=34 flag=1 best=8 final=8 nav=7
+DBG I4 i=5 mb=34 flag=1 best=8 final=8 nav=7
+DBG I4 i=6 mb=34 flag=1 best=8 final=8 nav=7
+DBG I4 i=7 mb=34 flag=1 best=8 final=8 nav=7
+DBG I4 i=8 mb=34 flag=1 best=3 final=3 nav=7
+DBG I4 i=9 mb=34 flag=0 best=8 final=8 nav=7
+DBG I4 i=10 mb=34 flag=1 best=3 final=3 nav=7
+DBG I4 i=11 mb=34 flag=0 best=8 final=8 nav=7
+DBG I4 i=12 mb=34 flag=1 best=8 final=8 nav=7
+DBG I4 i=13 mb=34 flag=1 best=8 final=8 nav=7
+DBG I4 i=14 mb=34 flag=1 best=8 final=8 nav=7
+DBG I4 i=15 mb=34 flag=1 best=8 final=8 nav=7
+DBG I4E mb=34 pos=13310
+DBG BsGetUe lz=0 curbits=bdbc4000 left=-2 off=1666
+DBG BsGetUe lz=1 curbits=7b788000 left=-1 off=1666
+DBG CBP mb=34 cbp=15 pos=13314
+DBG BsGetUe lz=0 curbits=dbc6e7fc left=-14 off=1668
+DBG POS post mb=34 pos=13610 ret=0
+DBG POS pre mb=35 pos=13610 left=-14
+DBG MBI mbXy=35 x=3 y=2 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2e707978 left=-14 off=1705
+DBG BsGetUe lz=0 curbits=ce0f2f00 left=-9 off=1705
+DBG BsGetUe lz=0 curbits=9c1e5e00 left=-8 off=1705
+DBG POS post mb=35 pos=13631 ret=0
+DBG POS pre mb=36 pos=13631 left=-9
+DBG MBI mbXy=36 x=4 y=2 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2f08e000 left=-9 off=1707
+DBG BsGetUe lz=0 curbits=e11c0000 left=-4 off=1707
+DBG BsGetUe lz=0 curbits=c2380000 left=-3 off=1707
+DBG POS post mb=36 pos=13639 ret=0
+DBG POS pre mb=37 pos=13639 left=-9
+DBG MBI mbXy=37 x=5 y=2 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=4 curbits=08e00080 left=-9 off=1708
+DBG BsGetUe lz=0 curbits=c0010000 left=0 off=1708
+DBG BsGetUe lz=0 curbits=80020060 left=-15 off=1710
+DBG POS post mb=37 pos=13896 ret=0
+DBG POS pre mb=38 pos=13896 left=-16
+DBG MBI mbXy=38 x=6 y=2 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=0 curbits=b93bbbef left=-16 off=1741
+DBG I4S mb=38 pos=13897
+DBG I4 i=0 mb=38 flag=0 best=8 final=8 nav=7
+DBG I4 i=1 mb=38 flag=0 best=3 final=3 nav=7
+DBG I4 i=2 mb=38 flag=0 best=8 final=8 nav=7
+DBG I4 i=3 mb=38 flag=0 best=8 final=8 nav=7
+DBG I4 i=4 mb=38 flag=0 best=8 final=8 nav=7
+DBG I4 i=5 mb=38 flag=0 best=8 final=8 nav=7
+DBG I4 i=6 mb=38 flag=1 best=8 final=8 nav=7
+DBG I4 i=7 mb=38 flag=1 best=8 final=8 nav=7
+DBG I4 i=8 mb=38 flag=0 best=8 final=8 nav=7
+DBG I4 i=9 mb=38 flag=1 best=8 final=8 nav=7
+DBG I4 i=10 mb=38 flag=0 best=3 final=3 nav=7
+DBG I4 i=11 mb=38 flag=0 best=8 final=8 nav=7
+DBG I4 i=12 mb=38 flag=1 best=8 final=8 nav=7
+DBG I4 i=13 mb=38 flag=1 best=8 final=8 nav=7
+DBG I4 i=14 mb=38 flag=0 best=3 final=3 nav=7
+DBG I4 i=15 mb=38 flag=0 best=8 final=8 nav=7
+DBG I4E mb=38 pos=13946
+DBG BsGetUe lz=0 curbits=b8f29fc4 left=-14 off=1747
+DBG BsGetUe lz=1 curbits=71e53f88 left=-13 off=1747
+DBG CBP mb=38 cbp=15 pos=13950
+DBG BsGetUe lz=0 curbits=8f29fc40 left=-10 off=1747
+DBG POS post mb=38 pos=14666 ret=0
+DBG POS pre mb=39 pos=14666 left=-14
+DBG MBI mbXy=39 x=7 y=2 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=0 curbits=9dddcefc left=-14 off=1837
+DBG I4S mb=39 pos=14667
+DBG I4 i=0 mb=39 flag=0 best=3 final=3 nav=7
+DBG I4 i=1 mb=39 flag=1 best=3 final=3 nav=7
+DBG I4 i=2 mb=39 flag=0 best=8 final=8 nav=7
+DBG I4 i=3 mb=39 flag=0 best=8 final=8 nav=7
+DBG I4 i=4 mb=39 flag=0 best=8 final=8 nav=7
+DBG I4 i=5 mb=39 flag=0 best=3 final=3 nav=7
+DBG I4 i=6 mb=39 flag=1 best=8 final=8 nav=7
+DBG I4 i=7 mb=39 flag=0 best=8 final=8 nav=7
+DBG I4 i=8 mb=39 flag=1 best=8 final=8 nav=7
+DBG I4 i=9 mb=39 flag=1 best=8 final=8 nav=7
+DBG I4 i=10 mb=39 flag=1 best=8 final=8 nav=7
+DBG I4 i=11 mb=39 flag=1 best=8 final=8 nav=7
+DBG I4 i=12 mb=39 flag=1 best=8 final=8 nav=7
+DBG I4 i=13 mb=39 flag=1 best=8 final=8 nav=7
+DBG I4 i=14 mb=39 flag=1 best=8 final=8 nav=7
+DBG I4 i=15 mb=39 flag=1 best=8 final=8 nav=7
+DBG I4E mb=39 pos=14701
+DBG BsGetUe lz=0 curbits=b800e000 left=-11 off=1841
+DBG BsGetUe lz=1 curbits=7001c000 left=-10 off=1841
+DBG CBP mb=39 cbp=15 pos=14705
+DBG BsGetUe lz=0 curbits=800e0000 left=-7 off=1841
+DBG POS post mb=39 pos=15133 ret=0
+DBG POS pre mb=40 pos=15133 left=-11
+DBG MBI mbXy=40 x=8 y=2 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2e581960 left=-11 off=1895
+DBG BsGetUe lz=0 curbits=cb032c00 left=-6 off=1895
+DBG BsGetUe lz=0 curbits=96065800 left=-5 off=1895
+DBG POS post mb=40 pos=15154 ret=0
+DBG POS pre mb=41 pos=15154 left=-14
+DBG MBI mbXy=41 x=9 y=2 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2e779778 left=-14 off=1898
+DBG BsGetUe lz=0 curbits=cef2ef00 left=-9 off=1898
+DBG BsGetUe lz=0 curbits=9de5de00 left=-8 off=1898
+DBG POS post mb=41 pos=15171 ret=0
+DBG POS pre mb=42 pos=15171 left=-13
+DBG MBI mbXy=42 x=10 y=2 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2ef72770 left=-13 off=1900
+DBG BsGetUe lz=0 curbits=dee4ee00 left=-8 off=1900
+DBG BsGetUe lz=0 curbits=bdc9dc00 left=-7 off=1900
+DBG POS post mb=42 pos=15182 ret=0
+DBG POS pre mb=43 pos=15182 left=-10
+DBG MBI mbXy=43 x=11 y=2 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=0 curbits=b93bb940 left=-10 off=1901
+DBG I4S mb=43 pos=15183
+DBG I4 i=0 mb=43 flag=0 best=8 final=8 nav=7
+DBG I4 i=1 mb=43 flag=0 best=3 final=3 nav=7
+DBG I4 i=2 mb=43 flag=0 best=8 final=8 nav=7
+DBG I4 i=3 mb=43 flag=0 best=8 final=8 nav=7
+DBG I4 i=4 mb=43 flag=0 best=8 final=8 nav=7
+DBG I4 i=5 mb=43 flag=0 best=3 final=3 nav=7
+DBG I4 i=6 mb=43 flag=1 best=8 final=8 nav=7
+DBG I4 i=7 mb=43 flag=0 best=8 final=8 nav=7
+DBG I4 i=8 mb=43 flag=0 best=8 final=8 nav=7
+DBG I4 i=9 mb=43 flag=1 best=8 final=8 nav=7
+DBG I4 i=10 mb=43 flag=0 best=8 final=8 nav=7
+DBG I4 i=11 mb=43 flag=1 best=8 final=8 nav=7
+DBG I4 i=12 mb=43 flag=0 best=3 final=3 nav=7
+DBG I4 i=13 mb=43 flag=0 best=8 final=8 nav=7
+DBG I4 i=14 mb=43 flag=0 best=8 final=8 nav=7
+DBG I4 i=15 mb=43 flag=1 best=8 final=8 nav=7
+DBG I4E mb=43 pos=15235
+DBG BsGetUe lz=0 curbits=b8f29800 left=-5 off=1907
+DBG BsGetUe lz=1 curbits=71e53000 left=-4 off=1907
+DBG CBP mb=43 cbp=15 pos=15239
+DBG BsGetUe lz=0 curbits=8f298000 left=-1 off=1907
+DBG POS post mb=43 pos=15911 ret=0
+DBG POS pre mb=44 pos=15911 left=-9
+DBG MBI mbXy=44 x=12 y=2 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=0 curbits=93bddf00 left=-9 off=1992
+DBG I4S mb=44 pos=15912
+DBG I4 i=0 mb=44 flag=0 best=3 final=3 nav=7
+DBG I4 i=1 mb=44 flag=0 best=8 final=8 nav=7
+DBG I4 i=2 mb=44 flag=0 best=8 final=8 nav=7
+DBG I4 i=3 mb=44 flag=1 best=8 final=8 nav=7
+DBG I4 i=4 mb=44 flag=0 best=8 final=8 nav=7
+DBG I4 i=5 mb=44 flag=0 best=8 final=8 nav=7
+DBG I4 i=6 mb=44 flag=1 best=8 final=8 nav=7
+DBG I4 i=7 mb=44 flag=1 best=8 final=8 nav=7
+DBG I4 i=8 mb=44 flag=0 best=3 final=3 nav=7
+DBG I4 i=9 mb=44 flag=0 best=8 final=8 nav=7
+DBG I4 i=10 mb=44 flag=0 best=8 final=8 nav=7
+DBG I4 i=11 mb=44 flag=1 best=8 final=8 nav=7
+DBG I4 i=12 mb=44 flag=1 best=8 final=8 nav=7
+DBG I4 i=13 mb=44 flag=1 best=8 final=8 nav=7
+DBG I4 i=14 mb=44 flag=1 best=8 final=8 nav=7
+DBG I4 i=15 mb=44 flag=1 best=8 final=8 nav=7
+DBG I4E mb=44 pos=15952
+DBG BsGetUe lz=0 curbits=b89e0000 left=0 off=1996
+DBG BsGetUe lz=1 curbits=713c0016 left=-15 off=1998
+DBG CBP mb=44 cbp=15 pos=15956
+DBG BsGetUe lz=0 curbits=89e000b0 left=-12 off=1998
+DBG POS post mb=44 pos=16521 ret=0
+DBG POS pre mb=45 pos=16521 left=-15
+DBG MBI mbXy=45 x=13 y=2 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2e561404 left=-15 off=2069
+DBG BsGetUe lz=0 curbits=cac28080 left=-10 off=2069
+DBG BsGetUe lz=0 curbits=95850100 left=-9 off=2069
+DBG POS post mb=45 pos=16548 ret=0
+DBG POS pre mb=46 pos=16548 left=-12
+DBG MBI mbXy=46 x=14 y=2 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2e7797c0 left=-12 off=2072
+DBG BsGetUe lz=0 curbits=cef2f800 left=-7 off=2072
+DBG BsGetUe lz=0 curbits=9de5f000 left=-6 off=2072
+DBG POS post mb=46 pos=16565 ret=0
+DBG POS pre mb=47 pos=16565 left=-11
+DBG MBI mbXy=47 x=15 y=2 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2f9393c0 left=-11 off=2074
+DBG BsGetUe lz=0 curbits=f2727800 left=-6 off=2074
+DBG BsGetUe lz=0 curbits=e4e4f000 left=-5 off=2074
+DBG POS post mb=47 pos=16573 ret=0
+DBG POS pre mb=48 pos=16573 left=-11
+DBG MBI mbXy=48 x=0 y=3 w=16 lft=0 top=1 lt=0
+DBG BsGetUe lz=0 curbits=9393cee0 left=-11 off=2075
+DBG I4S mb=48 pos=16574
+DBG I4 i=0 mb=48 flag=0 best=3 final=3 nav=1
+DBG I4 i=1 mb=48 flag=0 best=8 final=8 nav=1
+DBG I4 i=2 mb=48 flag=0 best=3 final=3 nav=1
+DBG I4 i=3 mb=48 flag=0 best=8 final=8 nav=1
+DBG I4 i=4 mb=48 flag=1 best=8 final=8 nav=1
+DBG I4 i=5 mb=48 flag=0 best=3 final=3 nav=1
+DBG I4 i=6 mb=48 flag=1 best=8 final=8 nav=1
+DBG I4 i=7 mb=48 flag=0 best=8 final=8 nav=1
+DBG I4 i=8 mb=48 flag=0 best=3 final=3 nav=1
+DBG I4 i=9 mb=48 flag=0 best=8 final=8 nav=1
+DBG I4 i=10 mb=48 flag=0 best=3 final=3 nav=1
+DBG I4 i=11 mb=48 flag=0 best=8 final=8 nav=1
+DBG I4 i=12 mb=48 flag=1 best=8 final=8 nav=1
+DBG I4 i=13 mb=48 flag=1 best=8 final=8 nav=1
+DBG I4 i=14 mb=48 flag=1 best=8 final=8 nav=1
+DBG I4 i=15 mb=48 flag=1 best=8 final=8 nav=1
+DBG I4E mb=48 pos=16620
+DBG BsGetUe lz=0 curbits=b800e010 left=-12 off=2081
+DBG BsGetUe lz=1 curbits=7001c020 left=-11 off=2081
+DBG CBP mb=48 cbp=15 pos=16624
+DBG BsGetUe lz=0 curbits=800e0100 left=-8 off=2081
+DBG POS post mb=48 pos=17096 ret=0
+DBG POS pre mb=49 pos=17096 left=-16
+DBG MBI mbXy=49 x=1 y=3 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2e4e0152 left=-16 off=2141
+DBG BsGetUe lz=0 curbits=c9c02a40 left=-11 off=2141
+DBG BsGetUe lz=0 curbits=93805480 left=-10 off=2141
+DBG POS post mb=49 pos=17124 ret=0
+DBG POS pre mb=50 pos=17124 left=-12
+DBG MBI mbXy=50 x=2 y=3 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2e2e5f70 left=-12 off=2144
+DBG BsGetUe lz=0 curbits=c5cbee00 left=-7 off=2144
+DBG BsGetUe lz=0 curbits=8b97dc00 left=-6 off=2144
+DBG POS post mb=50 pos=17139 ret=0
+DBG POS pre mb=51 pos=17139 left=-13
+DBG MBI mbXy=51 x=3 y=3 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2fb93bb8 left=-13 off=2146
+DBG BsGetUe lz=0 curbits=f7277700 left=-8 off=2146
+DBG BsGetUe lz=0 curbits=ee4eee00 left=-7 off=2146
+DBG POS post mb=51 pos=17147 ret=0
+DBG POS pre mb=52 pos=17147 left=-13
+DBG MBI mbXy=52 x=4 y=3 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=0 curbits=b93bb958 left=-13 off=2147
+DBG I4S mb=52 pos=17148
+DBG I4 i=0 mb=52 flag=0 best=8 final=8 nav=7
+DBG I4 i=1 mb=52 flag=0 best=3 final=3 nav=7
+DBG I4 i=2 mb=52 flag=0 best=8 final=8 nav=7
+DBG I4 i=3 mb=52 flag=0 best=8 final=8 nav=7
+DBG I4 i=4 mb=52 flag=0 best=8 final=8 nav=7
+DBG I4 i=5 mb=52 flag=0 best=3 final=3 nav=7
+DBG I4 i=6 mb=52 flag=1 best=8 final=8 nav=7
+DBG I4 i=7 mb=52 flag=0 best=8 final=8 nav=7
+DBG I4 i=8 mb=52 flag=0 best=8 final=8 nav=7
+DBG I4 i=9 mb=52 flag=1 best=8 final=8 nav=7
+DBG I4 i=10 mb=52 flag=0 best=8 final=8 nav=7
+DBG I4 i=11 mb=52 flag=1 best=8 final=8 nav=7
+DBG I4 i=12 mb=52 flag=0 best=3 final=3 nav=7
+DBG I4 i=13 mb=52 flag=0 best=8 final=8 nav=7
+DBG I4 i=14 mb=52 flag=0 best=8 final=8 nav=7
+DBG I4 i=15 mb=52 flag=1 best=8 final=8 nav=7
+DBG I4E mb=52 pos=17200
+DBG BsGetUe lz=0 curbits=b8f29f00 left=-8 off=2153
+DBG BsGetUe lz=1 curbits=71e53e00 left=-7 off=2153
+DBG CBP mb=52 cbp=15 pos=17204
+DBG BsGetUe lz=0 curbits=8f29f000 left=-4 off=2153
+DBG POS post mb=52 pos=17877 ret=0
+DBG POS pre mb=53 pos=17877 left=-11
+DBG MBI mbXy=53 x=5 y=3 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=0 curbits=bbeef9a0 left=-11 off=2238
+DBG I4S mb=53 pos=17878
+DBG I4 i=0 mb=53 flag=0 best=8 final=8 nav=7
+DBG I4 i=1 mb=53 flag=0 best=8 final=8 nav=7
+DBG I4 i=2 mb=53 flag=1 best=8 final=8 nav=7
+DBG I4 i=3 mb=53 flag=1 best=8 final=8 nav=7
+DBG I4 i=4 mb=53 flag=0 best=8 final=8 nav=7
+DBG I4 i=5 mb=53 flag=0 best=8 final=8 nav=7
+DBG I4 i=6 mb=53 flag=1 best=8 final=8 nav=7
+DBG I4 i=7 mb=53 flag=1 best=8 final=8 nav=7
+DBG I4 i=8 mb=53 flag=0 best=3 final=3 nav=7
+DBG I4 i=9 mb=53 flag=0 best=8 final=8 nav=7
+DBG I4 i=10 mb=53 flag=1 best=3 final=3 nav=7
+DBG I4 i=11 mb=53 flag=0 best=8 final=8 nav=7
+DBG I4 i=12 mb=53 flag=1 best=8 final=8 nav=7
+DBG I4 i=13 mb=53 flag=1 best=8 final=8 nav=7
+DBG I4 i=14 mb=53 flag=1 best=8 final=8 nav=7
+DBG I4 i=15 mb=53 flag=1 best=8 final=8 nav=7
+DBG I4E mb=53 pos=17915
+DBG BsGetUe lz=0 curbits=b85ea000 left=-5 off=2242
+DBG BsGetUe lz=1 curbits=70bd4000 left=-4 off=2242
+DBG CBP mb=53 cbp=15 pos=17919
+DBG BsGetUe lz=0 curbits=85ea0000 left=-1 off=2242
+DBG POS post mb=53 pos=18484 ret=0
+DBG POS pre mb=54 pos=18484 left=-12
+DBG MBI mbXy=54 x=6 y=3 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2e560150 left=-12 off=2314
+DBG BsGetUe lz=0 curbits=cac02a00 left=-7 off=2314
+DBG BsGetUe lz=0 curbits=95805400 left=-6 off=2314
+DBG POS post mb=54 pos=18512 ret=0
+DBG POS pre mb=55 pos=18512 left=-16
+DBG MBI mbXy=55 x=7 y=3 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2e5865d2 left=-16 off=2318
+DBG BsGetUe lz=0 curbits=cb0cba40 left=-11 off=2318
+DBG BsGetUe lz=0 curbits=96197480 left=-10 off=2318
+DBG POS post mb=55 pos=18531 ret=0
+DBG POS pre mb=56 pos=18531 left=-13
+DBG MBI mbXy=56 x=8 y=3 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2e95c9d8 left=-13 off=2320
+DBG BsGetUe lz=0 curbits=d2b93b00 left=-8 off=2320
+DBG BsGetUe lz=0 curbits=a5727600 left=-7 off=2320
+DBG POS post mb=56 pos=18544 ret=0
+DBG POS pre mb=57 pos=18544 left=-16
+DBG MBI mbXy=57 x=9 y=3 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=0 curbits=b93bb95d left=-16 off=2322
+DBG I4S mb=57 pos=18545
+DBG I4 i=0 mb=57 flag=0 best=8 final=8 nav=7
+DBG I4 i=1 mb=57 flag=0 best=3 final=3 nav=7
+DBG I4 i=2 mb=57 flag=0 best=8 final=8 nav=7
+DBG I4 i=3 mb=57 flag=0 best=8 final=8 nav=7
+DBG I4 i=4 mb=57 flag=0 best=8 final=8 nav=7
+DBG I4 i=5 mb=57 flag=0 best=3 final=3 nav=7
+DBG I4 i=6 mb=57 flag=1 best=8 final=8 nav=7
+DBG I4 i=7 mb=57 flag=0 best=8 final=8 nav=7
+DBG I4 i=8 mb=57 flag=0 best=8 final=8 nav=7
+DBG I4 i=9 mb=57 flag=1 best=8 final=8 nav=7
+DBG I4 i=10 mb=57 flag=0 best=8 final=8 nav=7
+DBG I4 i=11 mb=57 flag=1 best=8 final=8 nav=7
+DBG I4 i=12 mb=57 flag=1 best=8 final=8 nav=7
+DBG I4 i=13 mb=57 flag=1 best=8 final=8 nav=7
+DBG I4 i=14 mb=57 flag=1 best=8 final=8 nav=7
+DBG I4 i=15 mb=57 flag=1 best=8 final=8 nav=7
+DBG I4E mb=57 pos=18588
+DBG BsGetUe lz=0 curbits=b8f29000 left=-4 off=2326
+DBG BsGetUe lz=1 curbits=71e52000 left=-3 off=2326
+DBG CBP mb=57 cbp=15 pos=18592
+DBG BsGetUe lz=0 curbits=8f290000 left=0 off=2326
+DBG POS post mb=57 pos=19125 ret=0
+DBG POS pre mb=58 pos=19125 left=-11
+DBG MBI mbXy=58 x=10 y=3 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=0 curbits=b95ddfe0 left=-11 off=2394
+DBG I4S mb=58 pos=19126
+DBG I4 i=0 mb=58 flag=0 best=8 final=8 nav=7
+DBG I4 i=1 mb=58 flag=0 best=3 final=3 nav=7
+DBG I4 i=2 mb=58 flag=1 best=8 final=8 nav=7
+DBG I4 i=3 mb=58 flag=0 best=8 final=8 nav=7
+DBG I4 i=4 mb=58 flag=0 best=8 final=8 nav=7
+DBG I4 i=5 mb=58 flag=0 best=8 final=8 nav=7
+DBG I4 i=6 mb=58 flag=1 best=8 final=8 nav=7
+DBG I4 i=7 mb=58 flag=1 best=8 final=8 nav=7
+DBG I4 i=8 mb=58 flag=1 best=8 final=8 nav=7
+DBG I4 i=9 mb=58 flag=1 best=8 final=8 nav=7
+DBG I4 i=10 mb=58 flag=1 best=8 final=8 nav=7
+DBG I4 i=11 mb=58 flag=1 best=8 final=8 nav=7
+DBG I4 i=12 mb=58 flag=1 best=8 final=8 nav=7
+DBG I4 i=13 mb=58 flag=1 best=8 final=8 nav=7
+DBG I4 i=14 mb=58 flag=1 best=8 final=8 nav=7
+DBG I4 i=15 mb=58 flag=1 best=8 final=8 nav=7
+DBG I4E mb=58 pos=19157
+DBG BsGetUe lz=0 curbits=b85ea7e0 left=-11 off=2398
+DBG BsGetUe lz=1 curbits=70bd4fc0 left=-10 off=2398
+DBG CBP mb=58 cbp=15 pos=19161
+DBG BsGetUe lz=0 curbits=85ea7e00 left=-7 off=2398
+DBG POS post mb=58 pos=19854 ret=0
+DBG POS pre mb=59 pos=19854 left=-10
+DBG MBI mbXy=59 x=11 y=3 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=0 curbits=e6ff7bc0 left=-10 off=2485
+DBG I4S mb=59 pos=19855
+DBG I4 i=0 mb=59 flag=1 best=8 final=8 nav=7
+DBG I4 i=1 mb=59 flag=1 best=8 final=8 nav=7
+DBG I4 i=2 mb=59 flag=0 best=3 final=3 nav=7
+DBG I4 i=3 mb=59 flag=0 best=8 final=8 nav=7
+DBG I4 i=4 mb=59 flag=1 best=8 final=8 nav=7
+DBG I4 i=5 mb=59 flag=1 best=8 final=8 nav=7
+DBG I4 i=6 mb=59 flag=1 best=8 final=8 nav=7
+DBG I4 i=7 mb=59 flag=1 best=8 final=8 nav=7
+DBG I4 i=8 mb=59 flag=1 best=3 final=3 nav=7
+DBG I4 i=9 mb=59 flag=0 best=8 final=8 nav=7
+DBG I4 i=10 mb=59 flag=1 best=3 final=3 nav=7
+DBG I4 i=11 mb=59 flag=0 best=8 final=8 nav=7
+DBG I4 i=12 mb=59 flag=1 best=8 final=8 nav=7
+DBG I4 i=13 mb=59 flag=1 best=8 final=8 nav=7
+DBG I4 i=14 mb=59 flag=1 best=8 final=8 nav=7
+DBG I4 i=15 mb=59 flag=1 best=8 final=8 nav=7
+DBG I4E mb=59 pos=19883
+DBG BsGetUe lz=0 curbits=bdbc6e78 left=-13 off=2489
+DBG BsGetUe lz=1 curbits=7b78dcf0 left=-12 off=2489
+DBG CBP mb=59 cbp=15 pos=19887
+DBG BsGetUe lz=0 curbits=dbc6e780 left=-9 off=2489
+DBG POS post mb=59 pos=20183 ret=0
+DBG POS pre mb=60 pos=20183 left=-9
+DBG MBI mbXy=60 x=12 y=3 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2e707900 left=-9 off=2526
+DBG BsGetUe lz=0 curbits=ce0f2000 left=-4 off=2526
+DBG BsGetUe lz=0 curbits=9c1e4000 left=-3 off=2526
+DBG POS post mb=60 pos=20204 ret=0
+DBG POS pre mb=61 pos=20204 left=-12
+DBG MBI mbXy=61 x=13 y=3 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=2 curbits=2f08e000 left=-12 off=2529
+DBG BsGetUe lz=0 curbits=e11c0000 left=-7 off=2529
+DBG BsGetUe lz=0 curbits=c2380000 left=-6 off=2529
+DBG POS post mb=61 pos=20212 ret=0
+DBG POS pre mb=62 pos=20212 left=-12
+DBG MBI mbXy=62 x=14 y=3 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=4 curbits=08e00080 left=-12 off=2530
+DBG BsGetUe lz=0 curbits=c0010000 left=-3 off=2530
+DBG BsGetUe lz=0 curbits=80020000 left=-2 off=2530
+DBG POS post mb=62 pos=20469 ret=0
+DBG POS pre mb=63 pos=20469 left=-11
+DBG MBI mbXy=63 x=15 y=3 w=16 lft=1 top=1 lt=1
+DBG BsGetUe lz=0 curbits=b93bbbe0 left=-11 off=2562
+DBG I4S mb=63 pos=20470
+DBG I4 i=0 mb=63 flag=0 best=8 final=8 nav=7
+DBG I4 i=1 mb=63 flag=0 best=3 final=3 nav=7
+DBG I4 i=2 mb=63 flag=0 best=8 final=8 nav=7
+DBG I4 i=3 mb=63 flag=0 best=8 final=8 nav=7
+DBG I4 i=4 mb=63 flag=0 best=8 final=8 nav=7
+DBG I4 i=5 mb=63 flag=0 best=8 final=8 nav=7
+DBG I4 i=6 mb=63 flag=1 best=8 final=8 nav=7
+DBG I4 i=7 mb=63 flag=1 best=8 final=8 nav=7
+DBG I4 i=8 mb=63 flag=0 best=8 final=8 nav=7
+DBG I4 i=9 mb=63 flag=1 best=8 final=8 nav=7
+DBG I4 i=10 mb=63 flag=0 best=3 final=3 nav=7
+DBG I4 i=11 mb=63 flag=0 best=8 final=8 nav=7
+DBG I4 i=12 mb=63 flag=1 best=8 final=8 nav=7
+DBG I4 i=13 mb=63 flag=1 best=8 final=8 nav=7
+DBG I4 i=14 mb=63 flag=0 best=3 final=3 nav=7
+DBG I4 i=15 mb=63 flag=0 best=8 final=8 nav=7
+DBG I4E mb=63 pos=20519
+DBG BsGetUe lz=0 curbits=b8f29f80 left=-9 off=2568
+DBG BsGetUe lz=1 curbits=71e53f00 left=-8 off=2568
+DBG CBP mb=63 cbp=15 pos=20523
+DBG BsGetUe lz=0 curbits=8f29f800 left=-5 off=2568
+DBG POS post mb=63 pos=21239 ret=0
+DBG DCAU dec ret=0 total=0
+DBG TSC dq=0 dep=0 w=256 h=64 maxW=256 avc=0 picW=256 picH=64 stride=320 pts=64
+DBG RC mb=0 x=0 y=0 mode=6 stride=160 offU=0 offV=0
+DBG RC mb=1 x=1 y=0 mode=4 stride=160 offU=8 offV=8
+DBG RC mb=2 x=2 y=0 mode=4 stride=160 offU=16 offV=16
+DBG RC mb=3 x=3 y=0 mode=4 stride=160 offU=24 offV=24
+DBG RC mb=4 x=4 y=0 mode=4 stride=160 offU=32 offV=32
+DBG RC mb=5 x=5 y=0 mode=4 stride=160 offU=40 offV=40
+DBG RC mb=6 x=6 y=0 mode=4 stride=160 offU=48 offV=48
+DBG RC mb=7 x=7 y=0 mode=4 stride=160 offU=56 offV=56
+DBG RC mb=8 x=8 y=0 mode=4 stride=160 offU=64 offV=64
+DBG RC mb=9 x=9 y=0 mode=4 stride=160 offU=72 offV=72
+DBG RC mb=10 x=10 y=0 mode=4 stride=160 offU=80 offV=80
+DBG RC mb=11 x=11 y=0 mode=4 stride=160 offU=88 offV=88
+DBG RC mb=12 x=12 y=0 mode=4 stride=160 offU=96 offV=96
+DBG RC mb=13 x=13 y=0 mode=4 stride=160 offU=104 offV=104
+DBG RC mb=14 x=14 y=0 mode=4 stride=160 offU=112 offV=112
+DBG RC mb=15 x=15 y=0 mode=4 stride=160 offU=120 offV=120
+DBG RC mb=16 x=0 y=1 mode=5 stride=160 offU=1280 offV=1280
+DBG RC mb=18 x=2 y=1 mode=0 stride=160 offU=1296 offV=1296
+DBG RC mb=19 x=3 y=1 mode=0 stride=160 offU=1304 offV=1304
+DBG RC mb=23 x=7 y=1 mode=0 stride=160 offU=1336 offV=1336
+DBG RC mb=24 x=8 y=1 mode=0 stride=160 offU=1344 offV=1344
+DBG RC mb=25 x=9 y=1 mode=0 stride=160 offU=1352 offV=1352
+DBG RC mb=29 x=13 y=1 mode=0 stride=160 offU=1384 offV=1384
+DBG RC mb=30 x=14 y=1 mode=0 stride=160 offU=1392 offV=1392
+DBG RC mb=32 x=0 y=2 mode=5 stride=160 offU=2560 offV=2560
+DBG RC mb=33 x=1 y=2 mode=0 stride=160 offU=2568 offV=2568
+DBG RC mb=34 x=2 y=2 mode=0 stride=160 offU=2576 offV=2576
+DBG RC mb=38 x=6 y=2 mode=0 stride=160 offU=2608 offV=2608
+DBG RC mb=39 x=7 y=2 mode=0 stride=160 offU=2616 offV=2616
+DBG RC mb=43 x=11 y=2 mode=0 stride=160 offU=2648 offV=2648
+DBG RC mb=44 x=12 y=2 mode=0 stride=160 offU=2656 offV=2656
+DBG RC mb=48 x=0 y=3 mode=5 stride=160 offU=3840 offV=3840
+DBG RC mb=52 x=4 y=3 mode=0 stride=160 offU=3872 offV=3872
+DBG RC mb=53 x=5 y=3 mode=0 stride=160 offU=3880 offV=3880
+DBG RC mb=57 x=9 y=3 mode=0 stride=160 offU=3912 offV=3912
+DBG RC mb=58 x=10 y=3 mode=0 stride=160 offU=3920 offV=3920
+DBG RC mb=59 x=11 y=3 mode=0 stride=160 offU=3928 offV=3928
+DBG RC mb=63 x=15 y=3 mode=0 stride=160 offU=3960 offV=3960
+DBG DCAU slice idx=1 dq=0 target=0 rec=1 total=64
+DBG DCAU preInit dq=0 idr=1 fn=0 pSps=16x32
+DBG DCAU IRPL ret=0
+DBG WDS enter dq=0 fn=0 total=64
+=================================================================
+==1==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x51200000114c at pc 0x6034f6997cae bp 0x7e36fb9fd350 sp 0x7e36fb9fd348
+WRITE of size 4 at 0x51200000114c thread T1
+    #0 0x6034f6997cad in WelsDec::WelsDecodeSlice(WelsDec::TagWelsDecoderContext*, bool, WelsDec::TagNalUnit*) [REDACTED_PATH]/decode_slice.cpp:1599
+    #1 0x6034f69c429c in WelsDec::DecodeCurrentAccessUnit(WelsDec::TagWelsDecoderContext*, unsigned char**, TagBufferInfo*) [REDACTED_PATH]/decoder_core.cpp:2747
+    #2 0x6034f69c64ba in WelsDec::ConstructAccessUnit(WelsDec::TagWelsDecoderContext*, unsigned char**, TagBufferInfo*) [REDACTED_PATH]/decoder_core.cpp:2371
+    #3 0x6034f69ad85b in WelsDecodeBs [REDACTED_PATH]/decoder.cpp:925
+    #4 0x6034f6a290b5 in WelsDec::CWelsDecoder::DecodeFrame2WithCtx(WelsDec::TagWelsDecoderContext*, unsigned char const*, int, unsigned char**, TagBufferInfo*) [REDACTED_PATH]/welsDecoderExt.cpp:812
+    #5 0x6034f6a2a2a9 in ConstructAccessUnit [REDACTED_PATH]/welsDecoderExt.cpp:111
+    #6 0x6034f6a2a2a9 in WelsDec::pThrProcFrame(void*) [REDACTED_PATH]/welsDecoderExt.cpp:125
+    #7 0x6034f6a223c0 in WelsDec::pThrProcInit(void*) [REDACTED_PATH]/welsDecoderExt.cpp:96
+    #8 0x7e36ff03b1d5 in asan_thread_start ../../../../src/libsanitizer/asan/asan_interceptors.cpp:234
+    #9 0x7e36feaf98ba  ([REDACTED_PATH]/libc.so.6+0x928ba) (BuildId: [REDACTED])
+    #10 0x7e36feb775af in __clone ([REDACTED_PATH]/libc.so.6+0x1105af) (BuildId: [REDACTED])
+
+0x51200000114c is located 1777 bytes after 283-byte region [0x512000000940,0x512000000a5b)
+allocated by thread T0 here:
+    #0 0x7e36ff0d4c57 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x6034f6942608 in WelsCommon::WelsMalloc(unsigned int, char const*, unsigned int) [REDACTED_PATH]/memory_align.cpp:72
+    #2 0x6034f69426d2 in WelsCommon::CMemoryAlign::WelsMalloc(unsigned int, char const*) [REDACTED_PATH]/memory_align.cpp:129
+    #3 0x6034f6942751 in WelsCommon::CMemoryAlign::WelsMallocz(unsigned int, char const*) [REDACTED_PATH]/memory_align.cpp:118
+    #4 0x6034f69bcdb4 in WelsDec::InitialDqLayersContext(WelsDec::TagWelsDecoderContext*, int, int) [REDACTED_PATH]/decoder_core.cpp:1579
+    #5 0x6034f69adb4e in SyncPictureResolutionExt [REDACTED_PATH]/decoder.cpp:970
+    #6 0x6034f69c0575 in WelsDec::AllocPicBuffOnNewSeqBegin(WelsDec::TagWelsDecoderContext*) [REDACTED_PATH]/decoder_core.cpp:2309
+    #7 0x6034f69c060e in WelsDec::InitConstructAccessUnit(WelsDec::TagWelsDecoderContext*, TagBufferInfo*) [REDACTED_PATH]/decoder_core.cpp:2336
+    #8 0x6034f6a2a72e in WelsDec::CWelsDecoder::ParseAccessUnit(WelsDec::tagSWelsDecThreadCtx&) [REDACTED_PATH]/welsDecoderExt.cpp:1325
+    #9 0x6034f6a2b2a1 in WelsDec::CWelsDecoder::ThreadDecodeFrameInternal(unsigned char const*, int, unsigned char**, TagBufferInfo*) [REDACTED_PATH]/welsDecoderExt.cpp:1381
+    #10 0x6034f6a2b5af in WelsDec::CWelsDecoder::DecodeFrameNoDelay(unsigned char const*, int, unsigned char**, TagBufferInfo*) [REDACTED_PATH]/welsDecoderExt.cpp:702
+    #11 0x6034f692ef3a in main [REDACTED_PATH]/dec1.cpp:25
+    #12 0x7e36fea90ca7  ([REDACTED_PATH]/libc.so.6+0x29ca7) (BuildId: [REDACTED])
+
+Thread T1 created by T0 here:
+    #0 0x7e36ff0ccae1 in pthread_create ../../../../src/libsanitizer/asan/asan_interceptors.cpp:245
+    #1 0x6034f693094d in WelsThreadCreate [REDACTED_PATH]/WelsThreadLib.cpp:247
+    #2 0x6034f6a218f2 in ThreadCreate [REDACTED_PATH]/wels_decoder_thread.cpp:55
+    #3 0x6034f6a245f6 in WelsDec::CWelsDecoder::OpenDecoderThreads() [REDACTED_PATH]/welsDecoderExt.cpp:322
+    #4 0x6034f6a25439 in WelsDec::CWelsDecoder::InitDecoder(TagSVCDecodingParam const*) [REDACTED_PATH]/welsDecoderExt.cpp:381
+    #5 0x6034f6a2568a in WelsDec::CWelsDecoder::Initialize(TagSVCDecodingParam const*) [REDACTED_PATH]/welsDecoderExt.cpp:272
+    #6 0x6034f692ecfa in main [REDACTED_PATH]/dec1.cpp:20
+    #7 0x7e36fea90ca7  ([REDACTED_PATH]/libc.so.6+0x29ca7) (BuildId: [REDACTED])
+
+SUMMARY: AddressSanitizer: heap-buffer-overflow [REDACTED_PATH]/decode_slice.cpp:1599 in WelsDec::WelsDecodeSlice(WelsDec::TagWelsDecoderContext*, bool, WelsDec::TagNalUnit*)
+Shadow bytes around the buggy address:
+  0x512000000e80: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x512000000f00: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x512000000f80: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x512000001000: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x512000001080: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+=>0x512000001100: fa fa fa fa fa fa fa fa fa[fa]fa fa fa fa fa fa
+  0x512000001180: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x512000001200: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x512000001280: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x512000001300: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x512000001380: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==1==ABORTING
