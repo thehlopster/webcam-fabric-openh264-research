@@ -5,6 +5,7 @@
   <a href="#abstract">Abstract</a> &nbsp;·&nbsp;
   <a href="#summary">Summary</a> &nbsp;·&nbsp;
   <a href="#impact">Impact</a> &nbsp;·&nbsp;
+  <a href="#remote-code-execution">RCE</a> &nbsp;·&nbsp;
   <a href="#remediation">Remediation</a> &nbsp;·&nbsp;
   <a href="#contents">Contents</a>
 </p>
@@ -72,14 +73,14 @@ The bug is in the OpenH264 decoder. The extension slice (NAL type 20) reuses `pp
 
 | Path | What |
 |:---|:---|
-| [docs/<wbr>FINDING.md](docs/FINDING.md) | Full technical paper: root cause, PoC byte layout, primitives, live exploit, impact, remediation |
+| [docs/<wbr>FINDING.md](docs/FINDING.md) | Full technical paper: root cause, PoC byte layout, primitives, live exploit, command execution, impact, remediation |
 | [live/<wbr>README.md](live/README.md) | Live in-game PoC: 130-byte payload, attacker/observer mods, server, how to re-run |
 | [evidence/<wbr>README.md](evidence/README.md) | Index of every log and what it shows |
 | [poc/](poc/) | `svc25.264` + generator (`mkpoc25.py`, `bits.py`) + Java harness `Poc2.java` |
 | [live/](live/) | Live testbed: 130-byte payload generator, attacker/observer mods, server config, launch script |
 | [evidence/](evidence/) | Crash logs (`hs_err`), ASan report, testbench and live logs, layout table |
 | [images/](images/) | Demo GIF/MP4 and static figures |
-| [scripts/](scripts/) | Helpers that produced the figures and parse the H.264 payloads |
+| [scripts/](scripts/) | Helpers that produced the figures and parse the H.264 payloads; `scripts/rce/` holds the RCE demo recorder, film renderer and chain figure |
 
 ## Reproduction
 
@@ -128,8 +129,46 @@ Both regenerate byte-for-byte (sha256 above).
 
 * **Remote kill of every viewer.** The stock server relays one broadcaster's frame to all viewers in `max_display_distance` (default 100 blocks) in the same dimension. One malicious client with `broadcast_permission` (default true) kills every such client — no server access, no crafted server.
 * **Memory corruption, not just a crash.** Per-macroblock arrays are written at attacker-chosen indices with partly attacker-controlled values; the extension slice can continue to `first_mb_in_slice` up to 8687 (level limit 543 macroblock rows). On `linux-x64` this faults in `libjavah264.so`; on `windows-x64` it was also observed as silent heap corruption that killed a GC thread later.
-* **Control-flow hijack shown live.** An I_PCM macroblock writes 384 attacker bytes at a chosen offset from the picture buffer. With the heap delta `ctx − pData[0]` known (or guessed), a row overwrites `ctx->pGetI16x16LumaPredFunc[6]` with `ucrtbase!system` and the next I16 macroblock calls it with `rcx = pPred`, running an attacker command on the victim (marker file written on the live client, 2026-12-21). Without a leak the delta is random per launch: only 3.4% of fresh decoders are reachable with the luma grid.
+* **Control-flow hijack shown live.** An I_PCM macroblock writes 384 attacker bytes at a chosen offset from the picture buffer. With the heap delta `ctx − pData[0]` known (or guessed), a row overwrites `ctx->pGetI16x16LumaPredFunc[6]` with `ucrtbase!system` and the next I16 macroblock calls it with `rcx = pPred`, running an attacker command on the victim (marker file written on the live client, 2026-12-20). Without a leak the delta is random per launch: only 3.4% of fresh decoders are reachable with the luma grid. See [Remote code execution](#remote-code-execution).
 * **No user click.** Video arrives automatically once the player joins a server.
+
+## Remote code execution
+
+With the heap layout known, the same write runs an attacker command on the victim. It was shown live twice (2026-12-20 and 2026-12-22) and is a **known-delta** proof: the delta `ctx − pData[0]` was read on the victim by a small observer mod (`wc-spy`).
+
+[![The live RCE run: attacker packets, the victim runs system("cd>rce") and the marker file appears](images/rce-demo.gif)](images/rce-demo.mp4)
+
+<p align="center">
+  <a href="images/rce-demo.mp4"><strong>▶ Watch the MP4</strong></a> &nbsp;·&nbsp;
+  <a href="images/fig-rce.png">How the call is built</a> &nbsp;·&nbsp;
+  <a href="images/rce-marker.png">Still: the marker</a>
+</p>
+
+A live run from 2026-12-22 23:26: attacker `VideoC2SPacket` seq 3 = `pair_A.264` (1,266 B), 400 ms later seq 4 = `pair_B.264` (128 B); the observer log shows `R00=cd>rce..` in buffer 1 and the marker file `rce` (56 B) is created in the victim's game directory 0.4 s later; the victim's JVM then dies in `C1 CompilerThread2` (`ntdll.dll+0x1283d`, late heap damage) and the attacker's chat shows `Victim left the game`. The pair was generated for `delta = 717,552` (buffer 1, slot `Chr_6` = `ctx+325792`, `A=203 X=9 R=12 kp=3257 H=204`), read from the victim by `wc-spy`.
+
+![The RCE chain in one picture: one I_PCM row, one call](images/fig-rce.png)
+
+The figure walks the chain on the 2026-12-20 run (`I16_6`, `delta = 1,092,528`, `cd>m1`); the 2026-12-22 run above is the same chain one slot over (`Chr_6`, `ctx+325792`, `slotOff = 0`), `delta = 717,552`, `cd>rce`.
+
+**The chain.** An I_PCM macroblock copies 384 attacker bytes to `pData[0] + 5120·A + 16·X + 320·r`, 16 bytes per row `r`. One 16-byte row overwrites `ctx+325624` — slot 6 of the intra-16×16 luma predictors — with `ucrtbase!system`. The command string (`cd>m1`) goes in row 0 of the I_PCM block at index 0 and again in row 0 of the block at `kp`; the following I16 mode-2 macroblock calls the slot with the decoder's own predicted-pixel pointer as the first argument (`pPred = pData[0]` for the IDR's first macroblock, `pData[0] + 5120·A + 16·X` for the macroblock at `kp`), so whichever call lands first runs `system("cd>m1")`. No address has to be leaked: `system` is boot-stable (`ucrtbase+0xdbae0`, identical bases in 176/176 launches on the test host) and the argument is computed by the decoder. The only unknown is the delta.
+
+**The precondition.** `A`, `X` and `R` are a function of `delta = ctx − pData[0]` of the buffer the crafted frame lands in, and that delta is different on every launch (352 live buffer deltas from 176 fresh decoders, all distinct). In the live proof it was read from the victim's process by the observer mod ([SpyMod.java](evidence/live/SpyMod.java)), which only logs pointers and does not change the layout; the pair was then generated for that delta and sent through the stock relay. Two runs closed it:
+
+* **2026-12-20, slot `I16_6` (`ctx+325624`):** `delta = 1,092,528`, `A=276, X=14, R=15`, `kp=4430`, `H=277`, `cd>m1`. Result: `pair_A.264` (1,284 B) + `pair_B.264` (128 B) → `ctx+325624 = 0x7ff87d32bae0` (and the neighbouring slot 5 zeroed) in the observer log, and the marker file `m1` (56 bytes, the victim's game directory) written by `cd>m1`. The victim's JVM crashed in `C1 CompilerThread1` (03:34:55 against the marker's 03:34:51), after the marker was on disk.
+* **2026-12-22 23:26 (the demo above), slot `Chr_6` (`ctx+325792`):** `delta = 717,552`, `A=203, X=9, R=12`, `kp=3257`, `H=204`, `cd>rce` (48th fresh victim of that loop). `pair_A.264` (1,266 B) + `pair_B.264` (128 B) → the observer log shows `R00=cd>rce..` in picture buffer 1 and the marker file `rce` (56 B, same content: the victim's game directory) appears 0.4 s after `pair_A`; the victim JVM dies 0.7 s after the marker in `C1 CompilerThread2` (`ntdll.dll+0x1283d`). Evidence: `evidence/live/rce1222_*`.
+
+For `Chr_6` the pointer lands at `ctx+325792` (`pGetIChromaPredFunc[6]`, offset `0 mod 16`, so `slotOff = 0`); the call still comes from the I16 mode-2 macroblock at `kp`, whose chroma predictor is forced to slot 6 (`Chr_6` is less reliable than `I16_6` in standalone tests, 5/6 vs 9/10 markers, but it covers the deltas `I16_6` cannot).
+
+**The clean variant is possible and was deliberately not pursued.** A delta-independent, no-leak RCE is the same chain with a blind sweep:
+
+* the reachable window is the wall — a luma row only reaches `ctx+325624` for a small positive delta: the window is 2.78 MB wide (`delta` up to ~2.45 MB, `H ≤ 543`); only 7 of 352 live buffers (2.0%) fall inside it, 6 of 176 fresh decoders (3.4%) are planable for slot 6 and ~4.0% for three slots together; inside the window the luma rows cover 80% of the 16-byte grid and the chroma rows add 2.54%;
+* a blind sweep was tried: 87 fresh-victim attempts (10 live-planable candidate deltas per victim, with and without the observer) produced 0 markers, and a wrong delta crashes the victim about half the time (12/24 and 27 of 62 in the two blind series);
+* one 16-row I_PCM block already carries the pointer in all 16 rows, covering 16 candidate deltas (step 320 B) per frame — verified standalone, but it does not widen the 2.78 MB window;
+* the dense `pScaledTCoeff` window (768 B per macroblock, 6.67 MB) puts `ctx+325624` in reach for 15 of 216 live layouts (6.94%), all on the writable AC grid; the write primitive is verified standalone, the end-to-end trigger is not;
+* `Chr_6` (`ctx+325792`) and `IdctFour` (`ctx+325808`) cover 3 more in-window deltas that `I16_6` cannot (`1023120, 2154672, 2296736`), and the 2026-12-22 run used `Chr_6` (`delta = 717,552`); the 3-slot union is the same 12 in-window live deltas (2.37% of buffers);
+* scans around the picture buffer found no `ctx` pointer at a constant offset from `pData[0]` to aim at instead.
+
+So a clean RCE needs a leak, a delta-independent target, or a long multi-delta sweep with relaunches — the follow-up *live blind marker — delta-independent target / multi-delta sweep* track. It was stopped on purpose once command execution through the stock relay was proven. Full detail, geometry and evidence: [docs/FINDING.md §13](docs/FINDING.md#13-remote-code-execution).
 
 ## Remediation
 

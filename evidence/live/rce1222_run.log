@@ -1,0 +1,56 @@
+START out=[REDACTED_PATH] cmd=cd>rce mark=rce max=200
+ATT 1 ctx=208404d79e0 cur=1 deltas={0: -175105776, 1: 867411120} slots={0: None, 1: None}
+ATT 2 ctx=1c0d82118b0 cur=1 deltas={0: 896623056, 1: 43876560} slots={0: None, 1: None}
+ATT 3 ctx=166cd630020 cur=1 deltas={0: 24661664, 1: 744832544} slots={0: None, 1: None}
+ATT 4 ctx=210e34af7b0 cur=1 deltas={0: 1758285488, 1: 2679688848} slots={0: None, 1: None}
+ATT 5 ctx=27e4a9388e0 cur=1 deltas={0: 851757520, 1: 2563984} slots={0: None, 1: None}
+ATT 6 ctx=26ee557c020 cur=1 deltas={0: 128677280, 1: 106868832} slots={0: None, 1: None}
+ATT 7 ctx=196a451e710 cur=1 deltas={0: 241972144, 1: 52227216} slots={0: None, 1: None}
+ATT 8 ctx=213cd0be070 cur=1 deltas={0: 908563024, 1: 2719824} slots={0: None, 1: None}
+ATT 9 ctx=2a12c88afe0 cur=1 deltas={0: 818565632, 1: -1751776} slots={0: None, 1: None}
+ATT 10 ctx=2e13adad6b0 cur=1 deltas={0: 720357104, 1: -13425680} slots={0: None, 1: None}
+ATT 11 ctx=274548ed260 cur=1 deltas={0: 9750048, 1: 909165312} slots={0: None, 1: None}
+ATT 12 ctx=1e5c54ce610 cur=1 deltas={0: 818616176, 1: 820846592} slots={0: None, 1: None}
+ATT 13 ctx=1cbd5594fe0 cur=1 deltas={0: 21154592, 1: -19618112} slots={0: None, 1: None}
+ATT 14 ctx=174dfc02880 cur=1 deltas={0: 1630004672, 1: 2502751120} slots={0: None, 1: None}
+ATT 15 ctx=2612489b900 cur=1 deltas={0: -32458704, 1: -29066960} slots={0: None, 1: None}
+ATT 16 ctx=2b6dea89980 cur=1 deltas={0: -144075696, 1: -56654512} slots={0: None, 1: None}
+ATT 17 ctx=181fa4dc8d0 cur=1 deltas={0: 1309695344, 1: 1300801488} slots={0: None, 1: None}
+ATT 18 ctx=18030250090 cur=1 deltas={0: 101713776, 1: 950393888} slots={0: None, 1: None}
+ATT 19 ctx=27120d48fe0 cur=1 deltas={0: 1555137648, 1: 21086960} slots={0: None, 1: None}
+ATT 20 ctx=1ee3c320300 cur=1 deltas={0: 885579456, 1: 33563888} slots={0: None, 1: None}
+ATT 21 ctx=255c1e87540 cur=1 deltas={0: 981323984, 1: 879443808} slots={0: None, 1: None}
+ATT 22 ctx=2e54db65e50 cur=1 deltas={0: -2462880976, 1: -2455562272} slots={0: None, 1: None}
+ATT 23 ctx=245da2b0090 cur=1 deltas={0: 14699216, 1: 909149840} slots={0: None, 1: None}
+ATT 24 ctx=189de64ad00 cur=1 deltas={0: 2470368848, 1: -11410016} slots={0: None, 1: None}
+ATT 25 ctx=191276b7020 cur=1 deltas={0: 133281968, 1: 14938800} slots={0: None, 1: None}
+ATT 26 ctx=278d249dfb0 cur=1 deltas={0: 924666016, 1: 897894992} slots={0: None, 1: None}
+ATT 27 ctx=1a8a1fe0ec0 cur=1 deltas={0: 778137136, 1: -26099056} slots={0: None, 1: None}
+ATT 28 ctx=20157005b40 cur=1 deltas={0: 26624960, 1: 50543728} slots={0: None, 1: None}
+ATT 29 ctx=21343d06c80 cur=1 deltas={0: -2604908384, 1: -1005632256} slots={0: None, 1: None}
+ATT 30 ctx=1a53c301f60 cur=1 deltas={0: 845046112, 1: 801995664} slots={0: None, 1: None}
+ATT 31 ctx=220e10848b0 cur=1 deltas={0: 27216528, 1: 2303860752} slots={0: None, 1: None}
+ATT 32 ctx=1f65f6be320 cur=1 deltas={0: 4827888, 1: 1631284448} slots={0: None, 1: None}
+ATT 33 ctx=21266a9aaa0 cur=1 deltas={0: 3731206688, 1: -11271584} slots={0: None, 1: None}
+ATT 34 ctx=218b42a8600 cur=1 deltas={0: 624666528, 1: 600688672} slots={0: None, 1: None}
+ATT 35 ctx=228245ae660 cur=1 deltas={0: 972586064, 1: 801732288} slots={0: None, 1: None}
+ATT 36 ctx=15d5e668870 cur=1 deltas={0: 3657057520, 1: 51488096} slots={0: None, 1: None}
+ATT 37 ctx=28e5fb72020 cur=1 deltas={0: 1693029168, 1: 293908576} slots={0: None, 1: None}
+ATT 38 ctx=24abb52ae10 cur=1 deltas={0: 755946800, 1: 759989744} slots={0: None, 1: None}
+ATT 39 ctx=187604f7a70 cur=1 deltas={0: 3643366176, 1: 40969312} slots={0: None, 1: None}
+ATT 40 ctx=197e1fcde70 cur=1 deltas={0: -1953488, 1: 2411961744} slots={0: None, 1: None}
+ATT 41 ctx=15c4a151820 cur=1 deltas={0: -1570784, 1: -2725792} slots={0: None, 1: None}
+ATT 42 ctx=2a9a1cb22f0 cur=1 deltas={0: 27938848, 1: 22014400} slots={0: None, 1: None}
+ATT 43 ctx=2759ee6e6e0 cur=1 deltas={0: 636986720, 1: 17584736} slots={0: None, 1: None}
+ATT 44 ctx=2093d6e6020 cur=1 deltas={0: 9432064, 1: 794983280} slots={0: None, 1: None}
+ATT 45 ctx=22b61f15020 cur=1 deltas={0: 2036742272, 1: 1934601936} slots={0: None, 1: None}
+ATT 46 ctx=22859649a90 cur=1 deltas={0: 784300976, 1: 33128320} slots={0: None, 1: None}
+ATT 47 ctx=2765fe61910 cur=1 deltas={0: -8256608, 1: 2120839184} slots={0: None, 1: None}
+ATT 48 ctx=152a4526f10 cur=1 deltas={0: 823730240, 1: 717552} slots={0: None, 1: 'Chr_6'}
+  extra base decoded, cur=0 target buf=1 still 717552
+  TARGET buf=1 delta=717552 slot=Chr_6 plan={'A': 203, 'X': 9, 'R': 12, 'slotOff': 0, 'kp': 3257, 'H': 204, 'delta': 717552, 'off': 325792, 'slot': 'Chr_6'} sys=7ff87d32bae0 ucrtbase=7ff87d250000
+  GEN {'slot': 'Chr_6', 'A': 203, 'X': 9, 'R': 12, 'slotOff': 0, 'kp': 3257, 'H': 204, 'delta': 717552, 'a_len': 1266, 'b_len': 128, 'pred_off': 1039504}
+  SLOT first/last: SLOT t=1797971197913 slot6=7ff821503110 i16slots= 7ff821502700 7ff821502520 7ff821502ed0 7ff821502300 7ff821561cf0 7ff82 | SLOT t=1797971197913 slot6=7ff821503110 i16slots= 7ff821502700 7ff821502520 7ff821502ed0 7ff821502300 7ff821561cf0 7ff82
+  MARKER b'[REDACTED_PATH]\r\n' bytes=56
+  RESULT marker=True crash=True left=True frames=87(0.0..2.606) hs=['hs_err_pid141044.log']
+SUCCESS
